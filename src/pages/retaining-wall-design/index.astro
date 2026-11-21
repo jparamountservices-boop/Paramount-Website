@@ -4,7 +4,7 @@
  * Offer: $200 design plan (normally $400) through Dec 15, 2026, credited 100%
  * toward the build. Builds start after Christmas.
  *
- * Standalone page (noindex) with a multi-step questionnaire wired to the
+ * Standalone page (noindex) with a short questionnaire wired to the
  * Netlify form "wall-design". On submit:
  *   1. Netlify emails Jay the submission (Forms → Notifications)
  *   2. netlify/functions/submission-created.mjs emails the lead the
@@ -143,15 +143,10 @@ const chip = 'flex cursor-pointer items-center gap-2 rounded-lg border border-[v
         <!-- Questionnaire -->
         <div id="questionnaire" class="scroll-mt-24 rounded-2xl border border-[var(--color-steel)] bg-white p-5 shadow-2xl sm:p-6">
           <p class="text-sm font-bold uppercase tracking-wider text-[var(--color-flame)]">Wall Design Questionnaire</p>
-          <p class="mt-1 text-sm text-[var(--color-concrete-dim)]">2 quick steps, under a minute.</p>
+          <p class="mt-1 text-sm text-[var(--color-concrete-dim)]">Takes about 30 seconds.</p>
           <p class="mt-3 rounded-lg bg-[var(--color-graphite-2)] px-3 py-2 text-sm text-[var(--color-bone)]">
             These answers help us hit your budget and make suggestions that fit your property. We’ll go over the rest on the phone.
           </p>
-
-          <div class="mt-4 h-2 overflow-hidden rounded-full bg-[var(--color-steel)]" aria-hidden="true">
-            <div id="progress" class="h-full w-1/2 rounded-full bg-[var(--color-flame)] transition-all"></div>
-          </div>
-          <p id="step-label" class="mt-2 text-xs font-semibold text-[var(--color-concrete-dim)]">Step 1 of 2: Your project</p>
 
           <form
             id="wall-form"
@@ -168,57 +163,27 @@ const chip = 'flex cursor-pointer items-center gap-2 rounded-lg border border-[v
             <input type="hidden" name="source" id="source-field" value="Facebook – Wall Design Offer" />
             <p class="hidden" aria-hidden="true"><label>Don’t fill this out: <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
 
-            <!-- STEP 1: the project -->
-            <fieldset data-step="1" class="grid gap-5">
-              <div>
-                <span class={lbl}>What do you need the wall to do?</span>
-                <div class="grid gap-2 sm:grid-cols-2">
-                  {['Hold back a slope / stop erosion', 'Create flat, usable yard', 'Replace a leaning or failing wall', 'Something else / not sure'].map((o, i) => (
-                    <label class={chip}><input type="radio" name="wall_purpose" value={o} required={i === 0} class="accent-[var(--color-flame)]" />{o}</label>
-                  ))}
-                </div>
-              </div>
-              <label class="block">
-                <span class={lbl}>About how tall at the highest point?</span>
-                <select required name="wall_height" class={step}>
-                  <option value="" disabled selected>Select…</option>
-                  <option>Under 2 ft</option><option>2 – 4 ft</option><option>4 – 6 ft</option><option>Over 6 ft</option><option>Not sure</option>
-                </select>
-              </label>
-              <label class="block">
-                <span class={lbl}>Budget you’re comfortable with</span>
-                <select required name="budget" class={step}>
-                  <option value="" disabled selected>Select a range…</option>
-                  <option>$8,000 – $15,000</option><option>$15,000 – $30,000</option><option>$30,000 – $60,000</option><option>$60,000+</option><option>Not sure, need guidance</option>
-                </select>
-              </label>
-            </fieldset>
-
-            <!-- STEP 2: contact -->
-            <fieldset data-step="2" class="grid gap-4">
+            <div class="grid gap-4">
               <div class="grid gap-4 sm:grid-cols-2">
                 <label class="block"><span class={lbl}>Name</span><input required name="name" type="text" autocomplete="name" class={step} /></label>
                 <label class="block"><span class={lbl}>Phone</span><input required name="phone" type="tel" autocomplete="tel" class={step} /></label>
               </div>
-              <label class="block"><span class={lbl}>Email</span><input required name="email" type="email" autocomplete="email" class={step} /></label>
-              <label class="block"><span class={lbl}>Property address</span><input required name="address" type="text" autocomplete="street-address" placeholder="Street, city" class={step} /></label>
+              <label class="block"><span class={lbl}>Town or zip</span><input required name="town_zip" type="text" autocomplete="address-level2" class={step} /></label>
+              <label class="block">
+                <span class={lbl}>What’s going on in your yard?</span>
+                <textarea required name="yard_issue" rows="3" placeholder="slope washing out, want flat yard you can use" class={step}></textarea>
+              </label>
               <label class="block">
                 <span class={lbl}>Photo of the area <span class="font-normal text-[var(--color-concrete-dim)]">(optional)</span></span>
                 <input name="photo" type="file" accept="image/*" class="block w-full text-sm text-[var(--color-concrete)] file:mr-3 file:rounded-lg file:border-0 file:bg-[var(--color-graphite-2)] file:px-3 file:py-2 file:font-semibold" />
               </label>
-              <label class="flex items-start gap-2 rounded-lg bg-[var(--color-graphite-2)] p-3 text-sm text-[var(--color-bone)]">
-                <input required type="checkbox" name="design_fee_ok" value="Yes" class="mt-1 accent-[var(--color-flame)]" />
-                <span>I understand the design plan is <strong>{OFFER.price}</strong> (normally {OFFER.regular}) and is credited 100% toward my wall if I build with Paramount.</span>
-              </label>
-            </fieldset>
+            </div>
 
-            <div class="mt-6 flex gap-3">
-              <button type="button" id="back-btn" class="btn btn-ghost" hidden>Back</button>
-              <button type="button" id="next-btn" class="btn btn-primary flex-1">Next</button>
-              <button type="submit" id="submit-btn" class="btn btn-primary flex-1">Claim My Half-Off Design</button>
+            <div class="mt-6">
+              <button type="submit" id="submit-btn" class="btn btn-primary w-full">Start my wall plan</button>
             </div>
             <p class="mt-3 text-center text-xs text-[var(--color-concrete-dim)]">
-              We’ll call within 1 business day. Rather talk now? <a href={company.phoneHref} class="font-semibold text-[var(--color-flame-300)]">{company.phone}</a>
+              We’ll call or text you to talk it over. No fee until you decide on the $200 design plan.
             </p>
           </form>
         </div>
@@ -323,42 +288,6 @@ const chip = 'flex cursor-pointer items-center gap-2 rounded-lg border border-[v
         if (src && f) f.value = f.value + ' (' + src + ')';
       })();
 
-      // Multi-step questionnaire (without JS, all steps simply show at once)
-      (function () {
-        var form = document.getElementById('wall-form');
-        var steps = Array.prototype.slice.call(form.querySelectorAll('fieldset[data-step]'));
-        var names = ['Your project', 'Your contact info'];
-        var back = document.getElementById('back-btn');
-        var next = document.getElementById('next-btn');
-        var submit = document.getElementById('submit-btn');
-        var bar = document.getElementById('progress');
-        var label = document.getElementById('step-label');
-        var current = 0;
-
-        function show(i) {
-          steps.forEach(function (s, n) { s.hidden = n !== i; });
-          back.hidden = i === 0;
-          next.hidden = i === steps.length - 1;
-          submit.hidden = i !== steps.length - 1;
-          bar.style.width = ((i + 1) / steps.length) * 100 + '%';
-          label.textContent = 'Step ' + (i + 1) + ' of ' + steps.length + ': ' + names[i];
-          current = i;
-        }
-        function valid(i) {
-          var fields = steps[i].querySelectorAll('input, select, textarea');
-          for (var k = 0; k < fields.length; k++) {
-            if (!fields[k].checkValidity()) { fields[k].reportValidity(); return false; }
-          }
-          return true;
-        }
-        next.addEventListener('click', function () {
-          if (!valid(current)) return;
-          show(current + 1);
-          document.getElementById('questionnaire').scrollIntoView({ behavior: 'smooth', block: 'start' });
-        });
-        back.addEventListener('click', function () { show(current - 1); });
-        show(0);
-      })();
     </script>
   </body>
 </html>
