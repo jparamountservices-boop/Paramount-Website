@@ -45,7 +45,7 @@ a fraction of natural-stone cost. It handles our weather like any quality concre
 prep and jointing rules apply — and a good sealer with a non-slip additive keeps it from getting
 slick in our humidity.
 
-- **Best for:** the high-end stone look without paver pricing (~$18–$20 per square foot).
+- **Best for:** the high-end stone look without paver pricing (~$22–$26 per square foot).
 - **Trade-off:** it's still concrete, so it can develop hairline cracks (less visible in a busy pattern), and the sealer needs refreshing every couple of years.
 
 ## What we'd steer you away from

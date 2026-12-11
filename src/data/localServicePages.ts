@@ -34,7 +34,7 @@ export interface LocalServicePage {
 }
 
 const CONCRETE_COST =
-  'Concrete flatwork in this area runs about $12 per square foot for a broom or troweled finish and upwards of $18–$20 for stamped or stained decorative work. Size and access, whether the pour has to be pumped, the mix (PSI and fiber) and upgrades like wire mesh all affect the final number. We give itemized estimates.';
+  'Concrete flatwork in this area runs about $16–$17 per square foot for a broom or troweled finish and upwards of $22–$26 for stamped or stained decorative work. Size and access, whether the pour has to be pumped, the mix (PSI and fiber) and upgrades like wire mesh all affect the final number. We give itemized estimates.';
 
 const PAVER_COST =
   'Paver patios generally run about $25–$35 per square foot installed and paver driveways $45–$55, depending on the paver, pattern and base work. Walkways and steps are priced by the project rather than a flat per-foot rate. We give itemized estimates after seeing the space.';
@@ -55,7 +55,7 @@ const OUTDOOR_LIVING_RELATED = [
   'retaining-walls',
 ];
 const OUTDOOR_LIVING_COST =
-  'Outdoor living is custom work, priced by the plan — the patio, the cover, a kitchen or grill station, walls and lighting each carry their own range, and how they combine sets the total. Projects start at $4,000, and you get an itemized proposal after a phone consultation. Call or text (865) 237-9770 with a few photos for a ballpark.';
+  'Outdoor living is custom work, priced by the plan — the patio, the cover, a kitchen or grill station, walls and lighting each carry their own range, and how they combine sets the total. Projects start at $5,000, and you get an itemized proposal after a phone consultation. Call or text (865) 237-9770 with a few photos for a ballpark.';
 
 export const localServicePages: LocalServicePage[] = [
   /* ============================ KNOXVILLE ============================ */
@@ -100,7 +100,7 @@ export const localServicePages: LocalServicePage[] = [
     faqs: [
       {
         q: 'How much does a concrete driveway cost in Knoxville?',
-        a: 'A standard broom-finish concrete driveway in Knoxville runs about $12 per square foot, and a typical two-car driveway often lands between $6,000 and $10,000 depending on size, access, tear-out, drainage and mix upgrades. We measure your site and give you an itemized number.',
+        a: 'A standard broom-finish concrete driveway in Knoxville runs about $16–$17 per square foot, and a typical two-car driveway often lands between $9,500 and $13,500 depending on size, access, tear-out, drainage and mix upgrades. We measure your site and give you an itemized number.',
       },
       {
         q: 'Do you replace old, cracked concrete in older Knoxville neighborhoods?',
@@ -901,7 +901,7 @@ export const localServicePages: LocalServicePage[] = [
     areaSlug: 'lenoir-city',
     title: 'Paver Patios & Driveways in Lenoir City, TN | Paramount',
     metaDescription:
-      'Paver patios, walkways and driveways in Lenoir City, TN and Loudon County. Projects start at $4,000. Call or text (865) 237-9770.',
+      'Paver patios, walkways and driveways in Lenoir City, TN and Loudon County. Projects start at $5,000. Call or text (865) 237-9770.',
     h1: 'Paver Patios & Walkways in Lenoir City, TN',
     heroSubhead:
       'Paver patios, walkways and driveways built for lake lots and hillside yards around Lenoir City and Tellico.',
@@ -929,7 +929,7 @@ export const localServicePages: LocalServicePage[] = [
       },
     ],
     costNote:
-      'Paver patios generally run about $25–$35 per square foot installed and paver driveways $45–$55, with walkways and steps priced by the project. Projects start at $4,000. Call or text (865) 237-9770 a few photos and we’ll give you a ballpark over the phone.',
+      'Paver patios generally run about $25–$35 per square foot installed and paver driveways $45–$55, with walkways and steps priced by the project. Projects start at $5,000. Call or text (865) 237-9770 a few photos and we’ll give you a ballpark over the phone.',
     faqs: [
       {
         q: 'Do you need to come out first?',
@@ -937,7 +937,7 @@ export const localServicePages: LocalServicePage[] = [
       },
       {
         q: 'How much does a paver patio cost in Lenoir City?',
-        a: 'Most paver patios run about $25–$35 per square foot installed depending on the paver, pattern and base work; projects start at $4,000. We give an itemized number after seeing photos or the space.',
+        a: 'Most paver patios run about $25–$35 per square foot installed depending on the paver, pattern and base work; projects start at $5,000. We give an itemized number after seeing photos or the space.',
       },
     ],
     relatedServices: PAVER_RELATED,
@@ -953,7 +953,7 @@ export const localServicePages: LocalServicePage[] = [
     areaSlug: 'maryville',
     title: 'Outdoor Living in Maryville, TN | Patios, Covers & Kitchens | Paramount',
     metaDescription:
-      'Paver patios, covered patios, outdoor kitchens and retaining walls in Maryville and Blount County. Projects start at $4,000. Call (865) 237-9770.',
+      'Paver patios, covered patios, outdoor kitchens and retaining walls in Maryville and Blount County. Projects start at $5,000. Call (865) 237-9770.',
     h1: 'Outdoor Living in Maryville, TN',
     heroSubhead:
       'Covered patios, outdoor kitchens, paver patios and the retaining walls that make a hilly Blount County lot usable.',
@@ -1004,7 +1004,7 @@ export const localServicePages: LocalServicePage[] = [
     areaSlug: 'farragut',
     title: 'Outdoor Living in Farragut, TN | Patios, Covers & Kitchens | Paramount',
     metaDescription:
-      'Covered patios, outdoor kitchens and full backyard builds in Farragut, TN. Projects start at $4,000. Call or text (865) 237-9770.',
+      'Covered patios, outdoor kitchens and full backyard builds in Farragut, TN. Projects start at $5,000. Call or text (865) 237-9770.',
     h1: 'Outdoor Living in Farragut, TN',
     heroSubhead:
       'Covered patios, outdoor kitchens and designed backyard rooms for Farragut and West Knox.',
@@ -1055,7 +1055,7 @@ export const localServicePages: LocalServicePage[] = [
     areaSlug: 'west-knoxville',
     title: 'Outdoor Living in West Knoxville, TN | Paramount',
     metaDescription:
-      'Covered patios, outdoor kitchens and backyard builds in West Knoxville, TN. Projects start at $4,000. Call or text (865) 237-9770.',
+      'Covered patios, outdoor kitchens and backyard builds in West Knoxville, TN. Projects start at $5,000. Call or text (865) 237-9770.',
     h1: 'Outdoor Living in West Knoxville, TN',
     heroSubhead:
       'Covered patios, kitchens and backyard builds for West Knox and Hardin Valley.',

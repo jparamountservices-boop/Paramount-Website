@@ -103,7 +103,7 @@ export const serviceAreas: ServiceArea[] = [
     county: 'Knox County',
     title: 'Outdoor Living & Concrete in Hardin Valley, TN | Paramount',
     metaDescription:
-      'Concrete driveways, patios, pavers and outdoor living in Hardin Valley, TN. Projects start at $4,000. Call (865) 237-9770.',
+      'Concrete driveways, patios, pavers and outdoor living in Hardin Valley, TN. Projects start at $5,000. Call (865) 237-9770.',
     h1: 'Outdoor Living & Concrete Contractor in Hardin Valley, TN',
     heroSubhead:
       'New-construction patios, driveways, retaining walls and full backyard builds across Hardin Valley and the Pellissippi corridor.',

@@ -148,9 +148,9 @@ That said, here's what **the concrete floor itself** runs on a typical flat, acc
 
 | Court size | Square feet | Concrete cost |
 |---|---|---|
-| 20' x 30' shooting strip | 600 sq ft | $6,600 – $7,800 |
-| 30' x 50' half court | 1,500 sq ft | $16,500 – $19,500 |
-| 42' x 50' half court | 2,100 sq ft | $23,100 – $27,300 |
+| 20' x 30' shooting strip | 600 sq ft | $9,600 – $10,200 |
+| 30' x 50' half court | 1,500 sq ft | $24,000 – $25,500 |
+| 42' x 50' half court | 2,100 sq ft | $33,600 – $35,700 |
 
 **That is the slab and nothing else.** We'd rather show you a clean number for the part we control than bury a bunch of allowances in one figure and surprise you later. Everything below is quoted separately on your proposal:
 
