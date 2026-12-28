@@ -45,7 +45,7 @@ const schemas = [
 ---
 
 <BaseLayout
-  title={post.data.metaTitle ?? `${post.data.title} | Paramount`}
+  title={post.data.metaTitle ?? `${post.data.title} | Paramount Design & Build`}
   description={post.data.metaDescription ?? post.data.description}
   path={path}
   image={post.data.image}
@@ -60,7 +60,7 @@ const schemas = [
       <h1 class="mt-3 text-4xl font-black sm:text-5xl">{post.data.title}</h1>
       {post.data.heroSubhead && <p class="mt-4 text-lg text-[var(--color-concrete)]">{post.data.heroSubhead}</p>}
       <p class="mt-4 text-sm text-[var(--color-concrete-dim)]">
-        Published {fmt(post.data.pubDate)}{post.data.updatedDate && ` · Updated ${fmt(post.data.updatedDate)}`} · Paramount Concrete &amp; Hardscapes
+        Published {fmt(post.data.pubDate)}{post.data.updatedDate && ` · Updated ${fmt(post.data.updatedDate)}`} · Paramount Design &amp; Build
       </p>
     </div>
 

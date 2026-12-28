@@ -3,13 +3,13 @@ title: "Concrete Basketball Courts in Knoxville, TN: Why East Tennessee Families
 description: "A concrete basketball court gives your kids a place to practice every day. Here's what goes into building one in Knoxville and East Tennessee — sizing, base prep, drainage, finishes, and cost."
 slug: "concrete-basketball-courts-knoxville-tn"
 pubDate: 2026-08-09
-author: "Paramount Concrete Hardscapes"
+author: "Paramount Design and Build"
 category: "How-to"
 tags: ["basketball court", "concrete", "Knoxville", "backyard", "sport court"]
 image: "/images/blog/concrete-basketball-court-knoxville-hero.jpg"
 imageAlt: "Illustration of a backyard concrete basketball court with painted key, three-point line, and hoop"
 primaryKeyword: "concrete basketball court Knoxville"
-metaTitle: "Concrete Basketball Courts Knoxville TN | Paramount"
+metaTitle: "Concrete Basketball Courts Knoxville TN | Paramount Design & Build"
 metaDescription: "Backyard and driveway basketball courts in Knoxville and East TN — sizing, base prep, drainage, finishes and real cost ranges from a licensed builder."
 related: ["concrete/basketball-courts", "concrete/driveways", "outdoor-living", "retaining-walls", "pavers/patios"]
 faqs:
@@ -205,7 +205,7 @@ Yes, and we recommend it. A pickleball court is 20' x 44', which fits inside mos
 
 ## Serving Knoxville and East Tennessee
 
-Paramount Concrete Hardscapes builds concrete basketball courts, patios, driveways, paver installations, retaining walls, and full outdoor living projects throughout **Knox, Blount, Anderson, Sevier, and Loudon counties** — including Knoxville, Farragut, Hardin Valley, Karns, Powell, Halls, Fountain City, Bearden, Rocky Hill, West Knoxville, Maryville, Alcoa, Louisville, Friendsville, Oak Ridge, Clinton, Norris, Andersonville, Seymour, Sevierville, Kodak, Strawberry Plains, Corryton, Lenoir City, Loudon, and Tellico Village.
+Paramount Design and Build builds concrete basketball courts, patios, driveways, paver installations, retaining walls, and full outdoor living projects throughout **Knox, Blount, Anderson, Sevier, and Loudon counties** — including Knoxville, Farragut, Hardin Valley, Karns, Powell, Halls, Fountain City, Bearden, Rocky Hill, West Knoxville, Maryville, Alcoa, Louisville, Friendsville, Oak Ridge, Clinton, Norris, Andersonville, Seymour, Sevierville, Kodak, Strawberry Plains, Corryton, Lenoir City, Loudon, and Tellico Village.
 
 **Ready to talk through a court for your family?** Start with a phone consultation — we'll give you a realistic range before anybody drives anywhere.
 

@@ -23,7 +23,7 @@ export const serviceAreas: ServiceArea[] = [
     slug: 'knoxville',
     city: 'Knoxville',
     county: 'Knox County',
-    title: 'Concrete & Outdoor Living in Knoxville, TN | Service Area | Paramount',
+    title: 'Concrete & Outdoor Living in Knoxville, TN | Service Area | Paramount Design & Build',
     metaDescription:
       'Covered patios, pergolas, outdoor kitchens and backyard builds in Knoxville, TN, plus concrete driveways, patios and pavers. Call (865) 237-9770.',
     h1: 'Serving Knoxville, TN: Driveways, Patios & Outdoor Living',
@@ -49,7 +49,7 @@ export const serviceAreas: ServiceArea[] = [
     slug: 'farragut',
     city: 'Farragut',
     county: 'Knox County',
-    title: 'Outdoor Living & Concrete in Farragut, TN | Paramount',
+    title: 'Outdoor Living & Concrete in Farragut, TN | Paramount Design & Build',
     metaDescription:
       'Covered patios, pergolas, outdoor kitchens and backyard builds in Farragut, TN, plus concrete driveways, patios and pavers. Call (865) 237-9770.',
     h1: 'Outdoor Living & Concrete Contractor in Farragut, TN',
@@ -75,7 +75,7 @@ export const serviceAreas: ServiceArea[] = [
     slug: 'west-knoxville',
     city: 'West Knoxville',
     county: 'Knox County',
-    title: 'Outdoor Living & Concrete in West Knoxville, TN | Paramount',
+    title: 'Outdoor Living & Concrete in West Knoxville, TN | Paramount Design & Build',
     metaDescription:
       'Covered patios, pergolas, outdoor kitchens and backyard builds in West Knoxville, TN, plus concrete driveways, patios and pavers. Call (865) 237-9770.',
     h1: 'Outdoor Living & Concrete Contractor in West Knoxville, TN',
@@ -101,7 +101,7 @@ export const serviceAreas: ServiceArea[] = [
     slug: 'hardin-valley',
     city: 'Hardin Valley',
     county: 'Knox County',
-    title: 'Outdoor Living & Concrete in Hardin Valley, TN | Paramount',
+    title: 'Outdoor Living & Concrete in Hardin Valley, TN | Paramount Design & Build',
     metaDescription:
       'Concrete driveways, patios, pavers and outdoor living in Hardin Valley, TN. Projects start at $5,000. Call (865) 237-9770.',
     h1: 'Outdoor Living & Concrete Contractor in Hardin Valley, TN',
@@ -131,7 +131,7 @@ export const serviceAreas: ServiceArea[] = [
     slug: 'maryville',
     city: 'Maryville',
     county: 'Blount County',
-    title: 'Outdoor Living & Concrete in Maryville, TN | Paramount',
+    title: 'Outdoor Living & Concrete in Maryville, TN | Paramount Design & Build',
     metaDescription:
       'Covered patios, pergolas, outdoor kitchens and backyard builds in Maryville, TN, plus concrete driveways, patios and pavers. Call (865) 237-9770.',
     h1: 'Outdoor Living & Concrete Contractor in Maryville, TN',
@@ -156,7 +156,7 @@ export const serviceAreas: ServiceArea[] = [
     slug: 'oak-ridge',
     city: 'Oak Ridge',
     county: 'Anderson County',
-    title: 'Outdoor Living & Concrete in Oak Ridge, TN | Paramount',
+    title: 'Outdoor Living & Concrete in Oak Ridge, TN | Paramount Design & Build',
     metaDescription:
       'Covered patios, pergolas, outdoor kitchens and backyard builds in Oak Ridge, TN, plus concrete driveways, patios and pavers. Call (865) 237-9770.',
     h1: 'Outdoor Living & Concrete Contractor in Oak Ridge, TN',
@@ -181,7 +181,7 @@ export const serviceAreas: ServiceArea[] = [
     slug: 'sevierville',
     city: 'Sevierville',
     county: 'Sevier County',
-    title: 'Outdoor Living & Concrete in Sevierville, TN | Paramount',
+    title: 'Outdoor Living & Concrete in Sevierville, TN | Paramount Design & Build',
     metaDescription:
       'Covered patios, pergolas, outdoor kitchens and backyard builds in Sevierville, TN, plus concrete driveways, patios and pavers. Call (865) 237-9770.',
     h1: 'Outdoor Living & Concrete Contractor in Sevierville, TN',
@@ -206,7 +206,7 @@ export const serviceAreas: ServiceArea[] = [
     slug: 'lenoir-city',
     city: 'Lenoir City',
     county: 'Loudon County',
-    title: 'Outdoor Living & Concrete in Lenoir City, TN | Paramount',
+    title: 'Outdoor Living & Concrete in Lenoir City, TN | Paramount Design & Build',
     metaDescription:
       'Covered patios, pergolas, outdoor kitchens and backyard builds in Lenoir City, TN, plus concrete driveways, patios and pavers. Call (865) 237-9770.',
     h1: 'Outdoor Living & Concrete Contractor in Lenoir City, TN',
@@ -231,7 +231,7 @@ export const serviceAreas: ServiceArea[] = [
     slug: 'alcoa',
     city: 'Alcoa',
     county: 'Blount County',
-    title: 'Outdoor Living & Concrete in Alcoa, TN | Paramount',
+    title: 'Outdoor Living & Concrete in Alcoa, TN | Paramount Design & Build',
     metaDescription:
       'Covered patios, pergolas, outdoor kitchens and backyard builds in Alcoa, TN, plus concrete driveways, patios and pavers. Call (865) 237-9770.',
     h1: 'Outdoor Living & Concrete Contractor in Alcoa, TN',
@@ -256,7 +256,7 @@ export const serviceAreas: ServiceArea[] = [
     slug: 'louisville',
     city: 'Louisville',
     county: 'Blount County',
-    title: 'Outdoor Living & Concrete in Louisville, TN | Paramount',
+    title: 'Outdoor Living & Concrete in Louisville, TN | Paramount Design & Build',
     metaDescription:
       'Covered patios, pergolas, outdoor kitchens and backyard builds in Louisville, TN, plus concrete driveways, patios and pavers. Call (865) 237-9770.',
     h1: 'Outdoor Living & Concrete Contractor in Louisville, TN',
@@ -281,7 +281,7 @@ export const serviceAreas: ServiceArea[] = [
     slug: 'clinton',
     city: 'Clinton',
     county: 'Anderson County',
-    title: 'Outdoor Living & Concrete in Clinton, TN | Paramount',
+    title: 'Outdoor Living & Concrete in Clinton, TN | Paramount Design & Build',
     metaDescription:
       'Covered patios, pergolas, outdoor kitchens and backyard builds in Clinton, TN, plus concrete driveways, patios and pavers. Call (865) 237-9770.',
     h1: 'Outdoor Living & Concrete Contractor in Clinton, TN',
@@ -306,7 +306,7 @@ export const serviceAreas: ServiceArea[] = [
     slug: 'seymour',
     city: 'Seymour',
     county: 'Sevier County',
-    title: 'Outdoor Living & Concrete in Seymour, TN | Paramount',
+    title: 'Outdoor Living & Concrete in Seymour, TN | Paramount Design & Build',
     metaDescription:
       'Covered patios, pergolas, outdoor kitchens and backyard builds in Seymour, TN, plus concrete driveways, patios and pavers. Call (865) 237-9770.',
     h1: 'Outdoor Living & Concrete Contractor in Seymour, TN',
@@ -331,7 +331,7 @@ export const serviceAreas: ServiceArea[] = [
     slug: 'powell',
     city: 'Powell',
     county: 'Knox County',
-    title: 'Outdoor Living & Concrete in Powell, TN | Paramount',
+    title: 'Outdoor Living & Concrete in Powell, TN | Paramount Design & Build',
     metaDescription:
       'Covered patios, pergolas, outdoor kitchens and backyard builds in Powell, TN, plus concrete driveways, patios and pavers. Call (865) 237-9770.',
     h1: 'Outdoor Living & Concrete Contractor in Powell, TN',
@@ -356,7 +356,7 @@ export const serviceAreas: ServiceArea[] = [
     slug: 'karns',
     city: 'Karns',
     county: 'Knox County',
-    title: 'Outdoor Living & Concrete in Karns, TN | Paramount',
+    title: 'Outdoor Living & Concrete in Karns, TN | Paramount Design & Build',
     metaDescription:
       'Covered patios, pergolas, outdoor kitchens and backyard builds in Karns, TN, plus concrete driveways, patios and pavers. Call (865) 237-9770.',
     h1: 'Outdoor Living & Concrete Contractor in Karns, TN',

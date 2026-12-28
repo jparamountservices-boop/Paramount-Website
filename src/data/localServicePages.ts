@@ -66,7 +66,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Knoxville',
     county: 'Knox County',
     areaSlug: 'knoxville',
-    title: 'Knoxville Concrete Contractor | Driveways, Patios & Slabs | Paramount',
+    title: 'Knoxville Concrete Contractor | Driveways, Patios & Slabs | Paramount Design & Build',
     metaDescription:
       'Concrete driveways, patios, stamped work, and slabs in Knoxville, TN, built for clay soil and freeze-thaw winters. Call (865) 237-9770.',
     h1: 'Concrete Contractor in Knoxville, TN',
@@ -116,7 +116,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Knoxville',
     county: 'Knox County',
     areaSlug: 'knoxville',
-    title: 'Paver Patios & Driveways Knoxville TN | Belgard & Techo-Bloc | Paramount',
+    title: 'Paver Patios & Driveways Knoxville TN | Belgard & Techo-Bloc | Paramount Design & Build',
     metaDescription:
       'Paver patios, driveways and walkways in Knoxville, TN — Belgard & Techo-Bloc on a deep base that flexes with our clay. Call (865) 237-9770.',
     h1: 'Paver Patios & Driveways in Knoxville, TN',
@@ -163,7 +163,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'West Knoxville',
     county: 'Knox County',
     areaSlug: 'west-knoxville',
-    title: 'Concrete Contractor West Knoxville TN | Driveways & Patios | Paramount',
+    title: 'Concrete Contractor West Knoxville TN | Driveways & Patios | Paramount Design & Build',
     metaDescription:
       'Concrete driveways, patios and stamped concrete in West Knoxville, TN — Hardin Valley, Cedar Bluff, Bluegrass and Northshore. Call (865) 237-9770.',
     h1: 'Concrete Contractor in West Knoxville, TN',
@@ -208,7 +208,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'West Knoxville',
     county: 'Knox County',
     areaSlug: 'west-knoxville',
-    title: 'Paver Patios & Driveways West Knoxville TN | Paramount',
+    title: 'Paver Patios & Driveways West Knoxville TN | Paramount Design & Build',
     metaDescription:
       'Paver patios, driveways and walkways in West Knoxville, TN — Hardin Valley, Cedar Bluff and Northshore. Belgard & Techo-Bloc. Call (865) 237-9770.',
     h1: 'Paver Patios & Driveways in West Knoxville, TN',
@@ -255,7 +255,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Farragut',
     county: 'Knox County',
     areaSlug: 'farragut',
-    title: 'Concrete Contractor Farragut TN | Driveways & Decorative Concrete | Paramount',
+    title: 'Concrete Contractor Farragut TN | Driveways & Decorative Concrete | Paramount Design & Build',
     metaDescription:
       'Concrete driveways, patios and stamped concrete in Farragut, TN — built to the standard the neighborhood and HOA expect. Call (865) 237-9770.',
     h1: 'Concrete Contractor in Farragut, TN',
@@ -300,7 +300,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Farragut',
     county: 'Knox County',
     areaSlug: 'farragut',
-    title: 'Paver Patios & Driveways Farragut TN | Premium Outdoor Living | Paramount',
+    title: 'Paver Patios & Driveways Farragut TN | Premium Outdoor Living | Paramount Design & Build',
     metaDescription:
       'Premium paver patios, driveways and outdoor living in Farragut, TN — Belgard & Techo-Bloc built to a lasting standard. Call (865) 237-9770.',
     h1: 'Paver Patios & Driveways in Farragut, TN',
@@ -347,7 +347,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Maryville',
     county: 'Blount County',
     areaSlug: 'maryville',
-    title: 'Concrete Contractor Maryville TN | Driveways & Patios | Paramount',
+    title: 'Concrete Contractor Maryville TN | Driveways & Patios | Paramount Design & Build',
     metaDescription:
       'Concrete driveways, patios and stamped concrete in Maryville, TN and Blount County. Built for foothills terrain. Call (865) 237-9770.',
     h1: 'Concrete Contractor in Maryville, TN',
@@ -392,7 +392,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Maryville',
     county: 'Blount County',
     areaSlug: 'maryville',
-    title: 'Paver Patios & Driveways Maryville TN | Paramount',
+    title: 'Paver Patios & Driveways Maryville TN | Paramount Design & Build',
     metaDescription:
       'Paver patios, driveways and walkways in Maryville, TN — Belgard & Techo-Bloc built for foothills lots that move. Call (865) 237-9770.',
     h1: 'Paver Patios & Driveways in Maryville, TN',
@@ -439,7 +439,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Alcoa',
     county: 'Blount County',
     areaSlug: 'alcoa',
-    title: 'Concrete Contractor Alcoa TN | Driveways & Patios | Paramount',
+    title: 'Concrete Contractor Alcoa TN | Driveways & Patios | Paramount Design & Build',
     metaDescription:
       'Concrete driveways, patios and slabs in Alcoa, TN — near Springbrook, the Alcoa Highway corridor and McGhee Tyson. Call (865) 237-9770.',
     h1: 'Concrete Contractor in Alcoa, TN',
@@ -484,7 +484,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Alcoa',
     county: 'Blount County',
     areaSlug: 'alcoa',
-    title: 'Paver Patios & Driveways Alcoa TN | Paramount',
+    title: 'Paver Patios & Driveways Alcoa TN | Paramount Design & Build',
     metaDescription:
       'Paver patios, driveways and walkways in Alcoa, TN — Belgard & Techo-Bloc installed on a base built to last. Call (865) 237-9770.',
     h1: 'Paver Patios & Driveways in Alcoa, TN',
@@ -531,7 +531,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Louisville',
     county: 'Blount County',
     areaSlug: 'louisville',
-    title: 'Concrete Contractor Louisville TN | Driveways & Patios | Paramount',
+    title: 'Concrete Contractor Louisville TN | Driveways & Patios | Paramount Design & Build',
     metaDescription:
       'Concrete driveways, patios and decorative concrete in Louisville, TN on Fort Loudoun Lake. Built for sloped, waterfront lots. Call (865) 237-9770.',
     h1: 'Concrete Contractor in Louisville, TN',
@@ -576,7 +576,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Louisville',
     county: 'Blount County',
     areaSlug: 'louisville',
-    title: 'Paver Patios & Lakeside Outdoor Living Louisville TN | Paramount',
+    title: 'Paver Patios & Lakeside Outdoor Living Louisville TN | Paramount Design & Build',
     metaDescription:
       'Paver patios, driveways and lakeside outdoor living in Louisville, TN on Fort Loudoun Lake. Built for sloped waterfront lots. Call (865) 237-9770.',
     h1: 'Paver Patios & Outdoor Living in Louisville, TN',
@@ -623,7 +623,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Oak Ridge',
     county: 'Anderson County',
     areaSlug: 'oak-ridge',
-    title: 'Concrete Contractor Oak Ridge TN | Driveways & Patios | Paramount',
+    title: 'Concrete Contractor Oak Ridge TN | Driveways & Patios | Paramount Design & Build',
     metaDescription:
       'Concrete driveways, patios and replacement concrete in Oak Ridge, TN — built for the city’s ridge lots and older homes. Call (865) 237-9770.',
     h1: 'Concrete Contractor in Oak Ridge, TN',
@@ -668,7 +668,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Oak Ridge',
     county: 'Anderson County',
     areaSlug: 'oak-ridge',
-    title: 'Paver Patios & Driveways Oak Ridge TN | Paramount',
+    title: 'Paver Patios & Driveways Oak Ridge TN | Paramount Design & Build',
     metaDescription:
       'Paver patios, driveways and walkways in Oak Ridge, TN — Belgard & Techo-Bloc built to flex with ridge-lot ground movement. Call (865) 237-9770.',
     h1: 'Paver Patios & Driveways in Oak Ridge, TN',
@@ -715,7 +715,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Clinton',
     county: 'Anderson County',
     areaSlug: 'clinton',
-    title: 'Concrete Contractor Clinton TN | Driveways & Patios | Paramount',
+    title: 'Concrete Contractor Clinton TN | Driveways & Patios | Paramount Design & Build',
     metaDescription:
       'Concrete driveways, patios and slabs in Clinton, TN and Anderson County — including riverside and rural lots. Call (865) 237-9770.',
     h1: 'Concrete Contractor in Clinton, TN',
@@ -760,7 +760,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Clinton',
     county: 'Anderson County',
     areaSlug: 'clinton',
-    title: 'Paver Patios & Driveways Clinton TN | Paramount',
+    title: 'Paver Patios & Driveways Clinton TN | Paramount Design & Build',
     metaDescription:
       'Paver patios, driveways and walkways in Clinton, TN and Anderson County — Belgard & Techo-Bloc built to last. Call (865) 237-9770.',
     h1: 'Paver Patios & Driveways in Clinton, TN',
@@ -807,7 +807,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Powell',
     county: 'Knox County',
     areaSlug: 'powell',
-    title: 'Concrete Contractor Powell TN | Driveways & Patios | Paramount',
+    title: 'Concrete Contractor Powell TN | Driveways & Patios | Paramount Design & Build',
     metaDescription:
       'Concrete driveways, patios and stamped concrete in Powell, TN — along the Emory Road corridor and North Knox. Call (865) 237-9770.',
     h1: 'Concrete Contractor in Powell, TN',
@@ -852,7 +852,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Powell',
     county: 'Knox County',
     areaSlug: 'powell',
-    title: 'Paver Patios & Driveways Powell TN | Paramount',
+    title: 'Paver Patios & Driveways Powell TN | Paramount Design & Build',
     metaDescription:
       'Paver patios, driveways and walkways in Powell, TN and North Knox — Belgard & Techo-Bloc built on a lasting base. Call (865) 237-9770.',
     h1: 'Paver Patios & Driveways in Powell, TN',
@@ -899,7 +899,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Lenoir City',
     county: 'Loudon County',
     areaSlug: 'lenoir-city',
-    title: 'Paver Patios & Driveways in Lenoir City, TN | Paramount',
+    title: 'Paver Patios & Driveways in Lenoir City, TN | Paramount Design & Build',
     metaDescription:
       'Paver patios, walkways and driveways in Lenoir City, TN and Loudon County. Projects start at $5,000. Call or text (865) 237-9770.',
     h1: 'Paver Patios & Walkways in Lenoir City, TN',
@@ -951,7 +951,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Maryville',
     county: 'Blount County',
     areaSlug: 'maryville',
-    title: 'Outdoor Living in Maryville, TN | Patios, Covers & Kitchens | Paramount',
+    title: 'Outdoor Living in Maryville, TN | Patios, Covers & Kitchens | Paramount Design & Build',
     metaDescription:
       'Paver patios, covered patios, outdoor kitchens and retaining walls in Maryville and Blount County. Projects start at $5,000. Call (865) 237-9770.',
     h1: 'Outdoor Living in Maryville, TN',
@@ -1002,7 +1002,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Farragut',
     county: 'Knox County',
     areaSlug: 'farragut',
-    title: 'Outdoor Living in Farragut, TN | Patios, Covers & Kitchens | Paramount',
+    title: 'Outdoor Living in Farragut, TN | Patios, Covers & Kitchens | Paramount Design & Build',
     metaDescription:
       'Covered patios, outdoor kitchens and full backyard builds in Farragut, TN. Projects start at $5,000. Call or text (865) 237-9770.',
     h1: 'Outdoor Living in Farragut, TN',
@@ -1053,7 +1053,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'West Knoxville',
     county: 'Knox County',
     areaSlug: 'west-knoxville',
-    title: 'Outdoor Living in West Knoxville, TN | Paramount',
+    title: 'Outdoor Living in West Knoxville, TN | Paramount Design & Build',
     metaDescription:
       'Covered patios, outdoor kitchens and backyard builds in West Knoxville, TN. Projects start at $5,000. Call or text (865) 237-9770.',
     h1: 'Outdoor Living in West Knoxville, TN',

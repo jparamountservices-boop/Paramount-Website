@@ -64,7 +64,7 @@ export const services: Service[] = [
     isHub: true,
     navGroup: 'Concrete',
     navLabel: 'Concrete (overview)',
-    title: 'Concrete Contractor Knoxville TN | Driveways, Patios & Slabs | Paramount',
+    title: 'Concrete Contractor Knoxville TN | Driveways, Patios & Slabs | Paramount Design & Build',
     metaDescription:
       'Concrete contractor in Knoxville, TN — driveways, patios, stamped concrete, sidewalks and slabs, done right. Call (865) 237-9770.',
     h1: 'Concrete Services in Knoxville, TN',
@@ -73,7 +73,7 @@ export const services: Service[] = [
     primaryKeyword: 'concrete contractor Knoxville TN',
     intro: [
       'Concrete is the foundation of almost every outdoor project — and in East Tennessee, it either lasts for decades or it cracks, heaves and stains within a few winters. The difference is never the bag of concrete. It’s the prep: the base, the grading, the drainage, the reinforcement and the joints.',
-      'Paramount Concrete & Hardscapes builds concrete that holds up to Knoxville’s clay soil and freeze-thaw cycles. We do the unglamorous work — proper sub-base compaction, correct slab thickness, rebar or fiber reinforcement, and control joints placed where the slab actually wants to crack — so your driveway or patio still looks right ten years from now.',
+      'Paramount Design & Build builds concrete that holds up to Knoxville’s clay soil and freeze-thaw cycles. We do the unglamorous work — proper sub-base compaction, correct slab thickness, rebar or fiber reinforcement, and control joints placed where the slab actually wants to crack — so your driveway or patio still looks right ten years from now.',
     ],
     sections: [
       {
@@ -124,7 +124,7 @@ export const services: Service[] = [
     photoFolder: 'driveways',
     navGroup: 'Concrete',
     navLabel: 'Concrete Driveways',
-    title: 'Concrete Driveway Installation in Knoxville, TN | Paramount',
+    title: 'Concrete Driveway Installation in Knoxville, TN | Paramount Design & Build',
     metaDescription:
       'New concrete driveways, replacements and extensions in Knoxville, TN — proper base, drainage and reinforcement for our clay. Call (865) 237-9770.',
     h1: 'Concrete Driveways in Knoxville, TN',
@@ -204,7 +204,7 @@ export const services: Service[] = [
     navGroup: 'Concrete',
     photoFolder: 'driveway-extensions',
     navLabel: 'Driveway Extensions',
-    title: 'Concrete Driveway Extensions in Knoxville, TN | Paramount',
+    title: 'Concrete Driveway Extensions in Knoxville, TN | Paramount Design & Build',
     metaDescription:
       'Widen a driveway or add a parking pad in Knoxville, Farragut, and West Knoxville. New concrete extensions, graded and poured to match. Call (865) 237-9770.',
     h1: 'Concrete Driveway Extensions in Knoxville, TN',
@@ -262,7 +262,7 @@ export const services: Service[] = [
     photoFolder: 'concrete-patios',
     navGroup: 'Concrete',
     navLabel: 'Concrete Patios',
-    title: 'Concrete Patio Contractors Knoxville TN | Custom Patios | Paramount',
+    title: 'Concrete Patio Contractors Knoxville TN | Custom Patios | Paramount Design & Build',
     metaDescription:
       'Concrete patio design and installation in Knoxville, TN — broom, stamped and decorative finishes with proper drainage. Call (865) 237-9770.',
     h1: 'Concrete Patios in Knoxville, TN',
@@ -310,7 +310,7 @@ export const services: Service[] = [
     photoFolder: 'stamped-concrete',
     navGroup: 'Concrete',
     navLabel: 'Decorative & Stamped',
-    title: 'Stamped & Decorative Concrete Knoxville TN | Patios & Driveways | Paramount',
+    title: 'Stamped & Decorative Concrete Knoxville TN | Patios & Driveways | Paramount Design & Build',
     metaDescription:
       'Premium stamped and decorative concrete in Knoxville, TN — stone, slate, brick and wood-plank patterns with color and borders. Call (865) 237-9770.',
     h1: 'Stamped & Decorative Concrete in Knoxville, TN',
@@ -362,7 +362,7 @@ export const services: Service[] = [
     parent: 'concrete',
     navGroup: 'Concrete',
     navLabel: 'Sidewalks & Walkways',
-    title: 'Concrete Sidewalks & Walkways Knoxville TN | Paramount',
+    title: 'Concrete Sidewalks & Walkways Knoxville TN | Paramount Design & Build',
     metaDescription:
       'Concrete sidewalk and walkway installation in Knoxville, TN — safe, level, properly-drained paths and steps. Call (865) 237-9770.',
     h1: 'Concrete Sidewalks & Walkways in Knoxville, TN',
@@ -441,7 +441,7 @@ export const services: Service[] = [
     parent: 'concrete',
     navGroup: 'Concrete',
     navLabel: 'Pool Decks',
-    title: 'Concrete Pool Decks Knoxville TN | Stamped & Slip-Resistant | Paramount',
+    title: 'Concrete Pool Decks Knoxville TN | Stamped & Slip-Resistant | Paramount Design & Build',
     metaDescription:
       'Concrete pool deck installation in Knoxville, TN — stamped, decorative and slip-resistant finishes that drain away from the pool. Call (865) 237-9770.',
     h1: 'Concrete Pool Decks in Knoxville, TN',
@@ -479,7 +479,7 @@ export const services: Service[] = [
     navLabel: 'Concrete Repair',
     hideFromMenus: true,
     noindex: true,
-    title: 'Concrete Repair Knoxville TN | Driveway & Slab Repair | Paramount',
+    title: 'Concrete Repair Knoxville TN | Driveway & Slab Repair | Paramount Design & Build',
     metaDescription:
       'Concrete section replacement in Knoxville, TN — we rebuild cracked, sunken and heaved sections on a proper base so they last. Call (865) 237-9770.',
     h1: 'Concrete Repair in Knoxville, TN',
@@ -546,7 +546,7 @@ export const services: Service[] = [
     parent: 'concrete',
     navGroup: 'Concrete',
     navLabel: 'Basketball Courts',
-    title: 'Concrete Basketball Courts Knoxville TN | Backyard Courts | Paramount',
+    title: 'Concrete Basketball Courts Knoxville TN | Backyard Courts | Paramount Design & Build',
     metaDescription:
       'Concrete basketball court slabs in Knoxville, TN — flat, level and crack-resistant, for a backyard half or full court. Call (865) 237-9770.',
     h1: 'Concrete Basketball Courts in Knoxville, TN',
@@ -607,7 +607,7 @@ export const services: Service[] = [
     parent: 'concrete',
     navGroup: 'Concrete',
     navLabel: 'Pickleball Courts',
-    title: 'Concrete Pickleball Courts Knoxville TN | Backyard Courts | Paramount',
+    title: 'Concrete Pickleball Courts Knoxville TN | Backyard Courts | Paramount Design & Build',
     metaDescription:
       'Concrete pickleball court slabs in Knoxville, TN — flat, true and crack-resistant, sized for a regulation backyard court. Call (865) 237-9770.',
     h1: 'Concrete Pickleball Courts in Knoxville, TN',
@@ -663,7 +663,7 @@ export const services: Service[] = [
     parent: 'concrete',
     navGroup: 'Concrete',
     navLabel: 'Garage Foundations',
-    title: 'Garage Foundations & Slabs Knoxville TN | Concrete | Paramount',
+    title: 'Garage Foundations & Slabs Knoxville TN | Concrete | Paramount Design & Build',
     metaDescription:
       'Concrete garage foundations and slabs in Knoxville, TN — thickened-edge slabs and footings engineered to resist cracking. Call (865) 237-9770.',
     h1: 'Garage Foundations & Slabs in Knoxville, TN',
@@ -726,7 +726,7 @@ export const services: Service[] = [
     parent: 'concrete',
     navGroup: 'Concrete',
     navLabel: 'Pole Barn Foundations',
-    title: 'Pole Barn Foundations & Slabs Knoxville TN | Concrete | Paramount',
+    title: 'Pole Barn Foundations & Slabs Knoxville TN | Concrete | Paramount Design & Build',
     metaDescription:
       'Concrete pole barn foundations and slabs in Knoxville, TN — post footings, piers and flat interior slabs for post-frame buildings. Call (865) 237-9770.',
     h1: 'Pole Barn Foundations & Slabs in Knoxville, TN',
@@ -791,7 +791,7 @@ export const services: Service[] = [
     isHub: true,
     navGroup: 'Pavers',
     navLabel: 'Pavers (overview)',
-    title: 'Paver Installation Knoxville TN | Patios, Driveways & Walkways | Paramount',
+    title: 'Paver Installation Knoxville TN | Patios, Driveways & Walkways | Paramount Design & Build',
     metaDescription:
       'Paver installation in Knoxville, TN — Belgard & Techo-Bloc patios, driveways, walkways and pool decks built to last. Call (865) 237-9770.',
     h1: 'Paver Installation in Knoxville, TN',
@@ -844,7 +844,7 @@ export const services: Service[] = [
     photoFolder: 'pavers',
     navGroup: 'Pavers',
     navLabel: 'Paver Patios',
-    title: 'Paver Patios Knoxville TN | Custom Belgard & Techo-Bloc Patios | Paramount',
+    title: 'Paver Patios Knoxville TN | Custom Belgard & Techo-Bloc Patios | Paramount Design & Build',
     metaDescription:
       'Paver patio design and installation in Knoxville, TN — Belgard & Techo-Bloc patios built on a deep compacted base. Call (865) 237-9770.',
     h1: 'Paver Patios in Knoxville, TN',
@@ -893,7 +893,7 @@ export const services: Service[] = [
     parent: 'pavers',
     navGroup: 'Pavers',
     navLabel: 'Paver Driveways',
-    title: 'Paver Driveways Knoxville TN | Installation | Paramount',
+    title: 'Paver Driveways Knoxville TN | Installation | Paramount Design & Build',
     metaDescription:
       'Paver driveway installation in Knoxville, TN — drainable interlocking driveways that flex with our soil and last 50+ years. Call (865) 237-9770.',
     h1: 'Paver Driveways in Knoxville, TN',
@@ -941,7 +941,7 @@ export const services: Service[] = [
     parent: 'pavers',
     navGroup: 'Pavers',
     navLabel: 'Paver Walkways',
-    title: 'Paver Walkways Knoxville TN | Paths & Steps | Paramount',
+    title: 'Paver Walkways Knoxville TN | Paths & Steps | Paramount Design & Build',
     metaDescription:
       'Paver walkway and pathway installation in Knoxville, TN — durable, elegant paths and steps that flex with the ground and never crack. Call (865) 237-9770.',
     h1: 'Paver Walkways in Knoxville, TN',
@@ -977,7 +977,7 @@ export const services: Service[] = [
     parent: 'pavers',
     navGroup: 'Pavers',
     navLabel: 'Paver Pool Decks',
-    title: 'Paver Pool Decks Knoxville TN | Cool, Slip-Resistant | Paramount',
+    title: 'Paver Pool Decks Knoxville TN | Cool, Slip-Resistant | Paramount Design & Build',
     metaDescription:
       'Paver pool deck installation in Knoxville, TN — cooler underfoot, slip-resistant, repairable pool decks that drain and last. Call (865) 237-9770.',
     h1: 'Paver Pool Decks in Knoxville, TN',
@@ -1016,7 +1016,7 @@ export const services: Service[] = [
     isHub: true,
     navGroup: 'Hardscapes',
     navLabel: 'Hardscapes (overview)',
-    title: 'Hardscaping Knoxville TN | Retaining Walls, Fire Pits & Walkways | Paramount',
+    title: 'Hardscaping Knoxville TN | Retaining Walls, Fire Pits & Walkways | Paramount Design & Build',
     metaDescription:
       'Hardscaping in Knoxville, TN — retaining walls, walkways, steps and fire pits built as one outdoor living space. Call (865) 237-9770.',
     h1: 'Hardscaping in Knoxville, TN',
@@ -1061,7 +1061,7 @@ export const services: Service[] = [
     isHub: true,
     navGroup: 'Outdoor Living',
     navLabel: 'Outdoor Living (overview)',
-    title: 'Outdoor Living Builder Knoxville TN | Covered Patios, Kitchens & Backyard Builds | Paramount',
+    title: 'Outdoor Living Builder Knoxville TN | Covered Patios, Kitchens & Backyard Builds | Paramount Design & Build',
     metaDescription:
       'Outdoor living builder in Knoxville & East TN: covered patios, pergolas, outdoor kitchens, sport courts and full backyard builds. Call (865) 237-9770.',
     h1: 'Outdoor Living in Knoxville, TN',
@@ -1135,7 +1135,7 @@ export const services: Service[] = [
     parent: 'outdoor-living',
     navGroup: 'Outdoor Living',
     navLabel: 'Patio Covers & Pergolas',
-    title: 'Covered Patios & Pergolas Knoxville TN | Kit & Custom | Paramount',
+    title: 'Covered Patios & Pergolas Knoxville TN | Kit & Custom | Paramount Design & Build',
     metaDescription:
       'Covered patios and pergolas in Knoxville, TN, engineered for wind and snow load, with slab, footings and lighting built in. Call (865) 237-9770.',
     h1: 'Covered Patios & Pergolas in Knoxville, TN',
@@ -1206,7 +1206,7 @@ export const services: Service[] = [
     parent: 'outdoor-living',
     navGroup: 'Outdoor Living',
     navLabel: 'Outdoor Kitchens',
-    title: 'Outdoor Kitchens Knoxville TN | Grill Islands to Full Builds | Paramount',
+    title: 'Outdoor Kitchens Knoxville TN | Grill Islands to Full Builds | Paramount Design & Build',
     metaDescription:
       'Outdoor kitchens in Knoxville & East TN: grill stations to full masonry kitchens with gas, water and power, built for freeze-thaw. Call (865) 237-9770.',
     h1: 'Outdoor Kitchens in Knoxville, TN',
@@ -1273,7 +1273,7 @@ export const services: Service[] = [
     parent: 'outdoor-living',
     navGroup: 'Outdoor Living',
     navLabel: 'Backyard Sport Courts',
-    title: 'Backyard Sport Courts Knoxville TN | Basketball & Multi-Sport | Paramount',
+    title: 'Backyard Sport Courts Knoxville TN | Basketball & Multi-Sport | Paramount Design & Build',
     metaDescription:
       'Backyard basketball and sport courts in Knoxville & East TN, built with the patio, cover and grill area as one project. Call (865) 237-9770.',
     h1: 'Backyard Sport Courts in Knoxville, TN',
@@ -1333,7 +1333,7 @@ export const services: Service[] = [
     parent: 'outdoor-living',
     navGroup: 'Outdoor Living',
     navLabel: 'Full Backyard Builds',
-    title: 'Full Backyard Builds Knoxville TN | Complete Outdoor Transformations | Paramount',
+    title: 'Full Backyard Builds Knoxville TN | Complete Outdoor Transformations | Paramount Design & Build',
     metaDescription:
       'Full backyard builds in Knoxville & East TN — design, grading, hardscape, covers, outdoor kitchens and lighting as one project. Call (865) 237-9770.',
     h1: 'Full Backyard Builds in Knoxville, TN',
@@ -1401,7 +1401,7 @@ export const services: Service[] = [
     parent: 'hardscapes',
     navGroup: 'Hardscapes',
     navLabel: 'Retaining Walls',
-    title: 'Retaining Walls Knoxville TN | Design & Installation | Paramount',
+    title: 'Retaining Walls Knoxville TN | Design & Installation | Paramount Design & Build',
     metaDescription:
       'Retaining wall design and installation in Knoxville, TN — block, boulder and stone walls with drainage that won’t bulge or fail. Call (865) 237-9770.',
     h1: 'Retaining Walls in Knoxville, TN',
@@ -1456,7 +1456,7 @@ export const services: Service[] = [
     parent: 'hardscapes',
     navGroup: 'Hardscapes',
     navLabel: 'Fire Pits',
-    title: 'Fire Pits Knoxville TN | Custom Fire Pit Builders | Paramount',
+    title: 'Fire Pits Knoxville TN | Custom Fire Pit Builders | Paramount Design & Build',
     metaDescription:
       'Fire pit design and installation in Knoxville, TN — wood-burning and gas, block, stone and paver fire features. Call (865) 237-9770.',
     h1: 'Fire Pits in Knoxville, TN',
@@ -1497,7 +1497,7 @@ export const services: Service[] = [
     parent: 'hardscapes',
     navGroup: 'Hardscapes',
     navLabel: 'Walkways & Steps',
-    title: 'Walkways & Stone Steps Knoxville TN | Hardscape Paths | Paramount',
+    title: 'Walkways & Stone Steps Knoxville TN | Hardscape Paths | Paramount Design & Build',
     metaDescription:
       'Walkways and stone steps in Knoxville, TN — paver, natural stone and flagstone paths and stairs that handle slopes safely. Call (865) 237-9770.',
     h1: 'Walkways & Stone Steps in Knoxville, TN',

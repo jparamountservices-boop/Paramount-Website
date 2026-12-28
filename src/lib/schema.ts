@@ -31,7 +31,7 @@ export function localBusinessSchema() {
     '@id': `${SITE}/#business`,
     name: company.name,
     description:
-      'Paramount Concrete & Hardscapes designs and builds new concrete, pavers, retaining walls, patio covers, and outdoor kitchens for homeowners across Knoxville and East Tennessee.',
+      'Paramount Design & Build designs and builds new concrete, pavers, retaining walls, patio covers, and outdoor kitchens for homeowners across Knoxville and East Tennessee.',
     url: SITE,
     telephone: company.phoneHref.replace('tel:', ''),
     email: company.email,

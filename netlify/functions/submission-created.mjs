@@ -8,7 +8,7 @@
  *
  * TO ACTIVATE (see docs/deployment/autoresponder-setup.md):
  *   RESEND_API_KEY      = your Resend API key
- *   AUTORESPONDER_FROM  = Paramount Concrete & Hardscapes <hello@paramountknox.com>
+ *   AUTORESPONDER_FROM  = Paramount Design & Build <hello@paramountknox.com>
  * Until RESEND_API_KEY is set, this function safely does nothing.
  */
 
@@ -156,7 +156,7 @@ export const handler = async (event) => {
     if (!apiKey || !to) return { statusCode: 200, body: 'skip' };
 
     const from = readEnv('AUTORESPONDER_FROM') ||
-      'Paramount Concrete & Hardscapes <onboarding@resend.dev>';
+      'Paramount Design & Build <onboarding@resend.dev>';
     const { subject, html: htmlBody, text: textBody } = buildEmail({ name: data.name, service: data.service, formName });
 
     const res = await fetch('https://api.resend.com/emails', {
@@ -225,7 +225,7 @@ function html(name, c) {
           </p>
         </td></tr>
         <tr><td style="background:#faf6f1;padding:16px 28px;font-size:12px;color:#8a8377;">
-          Paramount Concrete &amp; Hardscapes · Knoxville, TN · You're getting this because you asked for a
+          Paramount Design &amp; Build · Knoxville, TN · You're getting this because you asked for a
           consultation at paramountknox.com.
         </td></tr>
       </table>
