@@ -1,8 +1,7 @@
 ---
 /**
- * Facebook/Meta ad landing page — Retaining Wall Design & Build offer.
- * Offer: $200 design plan (normally $400) through Dec 15, 2026, credited 100%
- * toward the build. Builds start after Christmas.
+ * Facebook/Meta ad landing page — Retaining Wall Design & Build.
+ * Offer: $300 design plan, credited 100% toward the build.
  *
  * Standalone page (noindex) with a short questionnaire wired to the
  * Netlify form "wall-design". On submit:
@@ -23,10 +22,7 @@ import { company } from '../../data/company';
 import { reviews } from '../../data/reviews';
 
 const OFFER = {
-  price: '$200',
-  regular: '$400',
-  ends: 'December 15',
-  endsISO: '2026-12-16T00:00:00-05:00',
+  price: '$300',
 };
 
 const path = '/retaining-wall-design/';
@@ -47,7 +43,7 @@ const faqs = [
     a: 'A free quote is a guess. A wall holds back tons of soil and water, and most wall failures come from drainage and planning mistakes nobody checked. The design plan measures, checks, and draws the wall before we price it, so the number you get is the real number. And if you build with us, the full fee comes off your project.',
   },
   {
-    q: 'Is the $200 really credited back?',
+    q: 'Is the $300 really credited back?',
     a: 'Yes. 100% of the design fee is credited toward your wall when you build with Paramount.',
   },
   {
@@ -56,7 +52,7 @@ const faqs = [
   },
   {
     q: 'Can you really build in winter?',
-    a: 'Yes. Segmental block and stone walls are one of the best winter projects. There’s no concrete curing to worry about for most of the work, and our crew has more open days than in spring. Designs booked by December 15 get the first build slots after Christmas.',
+    a: 'Yes. Segmental block and stone walls are one of the best winter projects. There’s no concrete curing to worry about for most of the work, and our crew has more open days than in spring. Winter is one of the best times of year to build a wall, so we can usually start sooner than in the spring rush.',
   },
   {
     q: 'Do I need an engineer?',
@@ -84,8 +80,8 @@ const chip = 'flex cursor-pointer items-center gap-2 rounded-lg border border-[v
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&display=swap" rel="stylesheet" />
     <SEO
-      title="Retaining Wall Design & Build | Half-Off Design Plan | Paramount"
-      description="Design your retaining wall this winter, build after Christmas. Wall plans, drainage plan and fixed price, $200 (normally $400) through December 15, credited toward your build."
+      title="Retaining Wall Design & Build | Design Plan | Paramount Design & Build"
+      description="Retaining wall design plan for Knoxville: measured plans, a drainage plan and one fixed price — $300, credited in full toward your build."
       path={path}
       noindex={true}
     />
@@ -93,9 +89,8 @@ const chip = 'flex cursor-pointer items-center gap-2 rounded-lg border border-[v
   <body>
     <!-- Offer bar -->
     <div class="bg-[var(--color-bone)] px-4 py-2 text-center text-sm font-semibold text-white">
-      Half-off design plans: <span class="text-[var(--color-flame)]">{OFFER.price}</span>
-      <span class="line-through opacity-60">{OFFER.regular}</span> · Ends {OFFER.ends}
-      <span id="countdown" class="ml-1 opacity-80"></span>
+      Retaining wall design plan: <span class="text-[var(--color-flame)]">{OFFER.price}</span>
+      · 100% credited toward your build
     </div>
 
     <!-- Minimal header: logo, back-link to main site, call -->
@@ -124,14 +119,14 @@ const chip = 'flex cursor-pointer items-center gap-2 rounded-lg border border-[v
           </p>
 
           <div class="mt-6 max-w-xl rounded-2xl border-2 border-[var(--color-flame)] bg-white p-5">
-            <p class="text-sm font-bold uppercase tracking-wider text-[var(--color-flame)]">Through {OFFER.ends} only</p>
+            <p class="text-sm font-bold uppercase tracking-wider text-[var(--color-flame)]">Design plan</p>
             <p class="mt-1 text-2xl font-black text-[var(--color-bone)]">
-              Design & Build Plan: {OFFER.price} <span class="text-lg font-semibold text-[var(--color-concrete-dim)] line-through">{OFFER.regular}</span>
+              Design &amp; Build Plan: {OFFER.price}
             </p>
             <ul class="mt-3 space-y-1.5 text-[var(--color-concrete)]">
               <li>✔ 100% credited toward your wall when you build with us</li>
-              <li>✔ Builds start right after Christmas</li>
-              <li>✔ Limited design spots each week</li>
+              <li>✔ We design it, then our own crew builds it</li>
+              <li>✔ One fixed price, no change-order surprises</li>
             </ul>
           </div>
 
@@ -183,7 +178,7 @@ const chip = 'flex cursor-pointer items-center gap-2 rounded-lg border border-[v
               <button type="submit" id="submit-btn" class="btn btn-primary w-full">Start my wall plan</button>
             </div>
             <p class="mt-3 text-center text-xs text-[var(--color-concrete-dim)]">
-              We’ll call or text you to talk it over. No fee until you decide on the $200 design plan.
+              We’ll call or text you to talk it over. No fee until you decide on the $300 design plan.
             </p>
           </form>
         </div>
@@ -238,7 +233,7 @@ const chip = 'flex cursor-pointer items-center gap-2 rounded-lg border border-[v
     <!-- Final CTA -->
     <section class="border-t border-[var(--color-steel)] bg-[var(--color-flame)]">
       <div class="wrap flex flex-col items-center justify-between gap-4 py-8 text-center sm:flex-row sm:text-left">
-        <p class="text-lg font-extrabold text-white">Half-off wall design ends {OFFER.ends}. Builds start after Christmas.</p>
+        <p class="text-lg font-extrabold text-white">Your wall, planned before it’s built — {OFFER.price}, credited toward the build.</p>
         <div class="flex flex-wrap gap-3">
           <a href="#questionnaire" class="btn bg-white text-[var(--color-ink)]" style="color:#1b1712">Start My Design</a>
           <a href={company.phoneHref} class="btn btn-ghost border-white text-white">Call {company.phone}</a>
@@ -270,16 +265,7 @@ const chip = 'flex cursor-pointer items-center gap-2 rounded-lg border border-[v
     </div>
     <div class="h-14 lg:hidden" aria-hidden="true"></div>
 
-    <script is:inline define:vars={{ endsISO: OFFER.endsISO }}>
-      // Countdown in the offer bar
-      (function () {
-        var el = document.getElementById('countdown');
-        if (!el) return;
-        var days = Math.ceil((new Date(endsISO) - new Date()) / 86400000);
-        if (days > 1) el.textContent = '(' + days + ' days left)';
-        else if (days === 1) el.textContent = '(last day!)';
-      })();
-
+    <script is:inline>
       // Tag the lead with the ad's UTM campaign if present
       (function () {
         var p = new URLSearchParams(location.search);
@@ -287,7 +273,6 @@ const chip = 'flex cursor-pointer items-center gap-2 rounded-lg border border-[v
         var f = document.getElementById('source-field');
         if (src && f) f.value = f.value + ' (' + src + ')';
       })();
-
     </script>
   </body>
 </html>

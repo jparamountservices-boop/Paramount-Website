@@ -1,6 +1,5 @@
 ---
 import { company } from '../data/company';
-import { hubServices } from '../data/services';
 import { serviceAreas } from '../data/serviceAreas';
 import SocialLinks from './SocialLinks.astro';
 import Logo from './Logo.astro';
@@ -20,11 +19,19 @@ const year = new Date().getFullYear();
       <p class="mb-3 text-sm font-bold uppercase tracking-wider text-[var(--color-bone)]">Services</p>
       <ul class="space-y-2 text-sm text-[var(--color-concrete)]">
         <li><a href="/outdoor-living/" class="transition hover:text-[var(--color-flame)]">Outdoor Living</a></li>
-        {hubServices.map((s) => (
-          <li><a href={`/${s.path}/`} class="transition hover:text-[var(--color-flame)]">{s.navLabel.replace(' (overview)', '')}</a></li>
-        ))}
+        <li><a href="/construction/" class="transition hover:text-[var(--color-flame)]">Construction</a></li>
+        <li><a href="/concrete/" class="transition hover:text-[var(--color-flame)]">Concrete</a></li>
+        <li><a href="/pavers/" class="transition hover:text-[var(--color-flame)]">Pavers</a></li>
+        <li><a href="/hardscapes/" class="transition hover:text-[var(--color-flame)]">Hardscapes</a></li>
         <li><a href="/retaining-walls/" class="transition hover:text-[var(--color-flame)]">Retaining Walls</a></li>
+      </ul>
+      <p class="mb-3 mt-6 text-sm font-bold uppercase tracking-wider text-[var(--color-bone)]">More</p>
+      <ul class="space-y-2 text-sm text-[var(--color-concrete)]">
+        <li><a href="/our-work/" class="transition hover:text-[var(--color-flame)]">Our Work</a></li>
+        <li><a href="/reviews/" class="transition hover:text-[var(--color-flame)]">Reviews</a></li>
         <li><a href="/cost-estimator/" class="transition hover:text-[var(--color-flame)]">Cost Estimator</a></li>
+        <li><a href="/blog/" class="transition hover:text-[var(--color-flame)]">Blog</a></li>
+        <li><a href="/about/" class="transition hover:text-[var(--color-flame)]">About</a></li>
       </ul>
     </div>
 
@@ -56,7 +63,7 @@ const year = new Date().getFullYear();
   <div class="border-t border-[var(--color-steel)]">
     <div class="wrap flex flex-col items-center justify-between gap-2 py-5 text-xs text-[var(--color-concrete-dim)] sm:flex-row">
       <p>© {year} {company.name}. Licensed &amp; insured. All rights reserved. <a href="/privacy-policy/" class="underline transition hover:text-[var(--color-flame)]">Privacy Policy</a></p>
-      <p>Concrete &amp; hardscape contractor serving Knoxville &amp; East Tennessee.</p>
+      <p>Outdoor living &amp; construction in Knoxville &amp; East Tennessee.</p>
     </div>
   </div>
 </footer>

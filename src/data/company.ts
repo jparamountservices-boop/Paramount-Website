@@ -7,15 +7,18 @@
  */
 
 export const company = {
-  name: 'Paramount Concrete & Hardscapes',
+  name: 'Paramount Design & Build',
+  // legalName — CONFIRM with Jay: the file said "Paramount Renovations" but his
+  // documents may read "Paramount Home Renovations". Not rendered anywhere on
+  // the site, so left as-is until confirmed.
   legalName: 'Paramount Renovations',
   // Company founded 2018 (per your live site: "Since 2018"). NOTE: elsewhere you
   // mention 15+ years of trade experience and 20 years — pick which to feature.
   yearFounded: 2018,
   yearsExperience: 20,
-  tagline: 'Knoxville Tennessee’s favorite concrete & hardscape contractor.',
+  tagline: 'Outdoor Living & Construction',
   description:
-    'Paramount Concrete & Hardscapes designs and builds concrete, pavers, retaining walls, patios and fire features for homeowners across Knoxville and East Tennessee.',
+    'Paramount Design & Build designs and builds outdoor living spaces, additions and remodels for homeowners across Knoxville and East Tennessee — one company for the plans, the permits and the build.',
 
   // NAP — must match Google Business Profile + every citation exactly.
   phone: '(865) 237-9770',

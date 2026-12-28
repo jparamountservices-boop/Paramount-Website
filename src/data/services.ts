@@ -64,7 +64,7 @@ export const services: Service[] = [
     isHub: true,
     navGroup: 'Concrete',
     navLabel: 'Concrete (overview)',
-    title: 'Concrete Contractor Knoxville TN | Driveways, Patios & Slabs | Paramount',
+    title: 'Concrete Contractor Knoxville TN | Driveways, Patios & Slabs | Paramount Design & Build',
     metaDescription:
       'Concrete contractor in Knoxville, TN — driveways, patios, stamped concrete, sidewalks and slabs, done right. Call (865) 237-9770.',
     h1: 'Concrete Services in Knoxville, TN',
@@ -73,7 +73,7 @@ export const services: Service[] = [
     primaryKeyword: 'concrete contractor Knoxville TN',
     intro: [
       'Concrete is the foundation of almost every outdoor project — and in East Tennessee, it either lasts for decades or it cracks, heaves and stains within a few winters. The difference is never the bag of concrete. It’s the prep: the base, the grading, the drainage, the reinforcement and the joints.',
-      'Paramount Concrete & Hardscapes builds concrete that holds up to Knoxville’s clay soil and freeze-thaw cycles. We do the unglamorous work — proper sub-base compaction, correct slab thickness, rebar or fiber reinforcement, and control joints placed where the slab actually wants to crack — so your driveway or patio still looks right ten years from now.',
+      'Paramount Design & Build builds concrete that holds up to Knoxville’s clay soil and freeze-thaw cycles. We do the unglamorous work — proper sub-base compaction, correct slab thickness, rebar or fiber reinforcement, and control joints placed where the slab actually wants to crack — so your driveway or patio still looks right ten years from now.',
     ],
     sections: [
       {
@@ -97,11 +97,11 @@ export const services: Service[] = [
       },
     ],
     costNote:
-      'Concrete flatwork in the Knoxville area generally runs about $12 per square foot for a broom or troweled finish, and upwards of $18–$20 for stained or stamped decorative work, with a $4,000 project minimum. The final number depends on the size and accessibility of the job, whether the concrete has to be pumped, the mix (PSI and fiber), and upgrades like wire mesh. We give itemized, no-pressure estimates so you can see exactly what you’re paying for.',
+      'Concrete flatwork in the Knoxville area generally runs about $16–$17 per square foot for a broom or troweled finish, and upwards of $22–$26 for stained or stamped decorative work, with a $5,000 project minimum. The final number depends on the size and accessibility of the job, whether the concrete has to be pumped, the mix (PSI and fiber), and upgrades like wire mesh. We give itemized, no-pressure estimates so you can see exactly what you’re paying for.',
     faqs: [
       {
         q: 'How much does concrete cost in Knoxville, TN?',
-        a: 'Most residential concrete flatwork in the Knoxville area runs about $12 per square foot for a broom or troweled finish, and upwards of $18–$20 for stained or stamped decorative work, with a $4,000 project minimum. The price depends on the size and access of the job, whether it needs to be pumped, the mix (PSI and fiber), and upgrades like wire mesh. We provide itemized estimates.',
+        a: 'Most residential concrete flatwork in the Knoxville area runs about $16–$17 per square foot for a broom or troweled finish, and upwards of $22–$26 for stained or stamped decorative work, with a $5,000 project minimum. The price depends on the size and access of the job, whether it needs to be pumped, the mix (PSI and fiber), and upgrades like wire mesh. We provide itemized estimates.',
       },
       {
         q: 'How long before I can drive or walk on new concrete?',
@@ -124,7 +124,7 @@ export const services: Service[] = [
     photoFolder: 'driveways',
     navGroup: 'Concrete',
     navLabel: 'Concrete Driveways',
-    title: 'Concrete Driveway Installation in Knoxville, TN | Paramount',
+    title: 'Concrete Driveway Installation in Knoxville, TN | Paramount Design & Build',
     metaDescription:
       'New concrete driveways, replacements and extensions in Knoxville, TN — proper base, drainage and reinforcement for our clay. Call (865) 237-9770.',
     h1: 'Concrete Driveways in Knoxville, TN',
@@ -165,19 +165,19 @@ export const services: Service[] = [
       heading: 'What a concrete driveway costs in Knoxville (2026)',
       columns: ['Driveway size', 'Typical installed cost'],
       rows: [
-        ['1-car (~290 sq ft)', '$4,250–$4,700'],
-        ['2-car (~600 sq ft)', '$7,200–$7,900'],
-        ['Long / rural (1,000+ sq ft)', '$12,000 and up'],
+        ['1-car (~290 sq ft)', '~$5,000 (project minimum)'],
+        ['2-car (~600 sq ft)', '$9,600–$10,200'],
+        ['Long / rural (1,000+ sq ft)', '$16,000 and up'],
       ],
-      note: 'Projects start at $4,000. Final price depends on size, access, tear-out, thickness and drainage.',
+      note: 'Projects start at $5,000. Final price depends on size, access, tear-out, thickness and drainage.',
       sourceLink: { label: 'Read our full Knoxville driveway cost breakdown', href: '/blog/how-much-does-a-concrete-driveway-cost-in-knoxville/' },
     },
     costNote:
-      'A typical Knoxville concrete driveway runs about $12 per square foot for a standard broom finish, or more with decorative finishes, tear-out of an existing slab, or added drainage. The final price also depends on size and access, whether the pour has to be pumped, and mix upgrades like higher PSI, fiber and wire mesh. We’ll measure and give you an exact, itemized number.',
+      'A typical Knoxville concrete driveway runs about $16–$17 per square foot for a standard broom finish, or more with decorative finishes, tear-out of an existing slab, or added drainage. The final price also depends on size and access, whether the pour has to be pumped, and mix upgrades like higher PSI, fiber and wire mesh. We’ll measure and give you an exact, itemized number.',
     faqs: [
       {
         q: 'How much does a concrete driveway cost in Knoxville?',
-        a: 'Standard broom-finish concrete driveways in the Knoxville area typically run about $12 per square foot installed. A standard 2-car driveway often lands in the $6,000–$10,000 range depending on size, access, thickness, tear-out, drainage and mix upgrades like fiber or wire mesh.',
+        a: 'Standard broom-finish concrete driveways in the Knoxville area typically run about $16–$17 per square foot installed. A standard 2-car driveway often lands in the $9,500–$13,500 range depending on size, access, thickness, tear-out, drainage and mix upgrades like fiber or wire mesh.',
       },
       {
         q: 'How long does a concrete driveway last?',
@@ -204,7 +204,7 @@ export const services: Service[] = [
     navGroup: 'Concrete',
     photoFolder: 'driveway-extensions',
     navLabel: 'Driveway Extensions',
-    title: 'Concrete Driveway Extensions in Knoxville, TN | Paramount',
+    title: 'Concrete Driveway Extensions in Knoxville, TN | Paramount Design & Build',
     metaDescription:
       'Widen a driveway or add a parking pad in Knoxville, Farragut, and West Knoxville. New concrete extensions, graded and poured to match. Call (865) 237-9770.',
     h1: 'Concrete Driveway Extensions in Knoxville, TN',
@@ -252,7 +252,7 @@ export const services: Service[] = [
         ],
       },
     ],
-    costNote: 'Projects start at $4,000.',
+    costNote: 'Projects start at $5,000.',
     faqs: [],
     related: ['concrete/driveways', 'concrete', 'pavers/driveways', 'outdoor-living/sport-courts'],
   },
@@ -262,7 +262,7 @@ export const services: Service[] = [
     photoFolder: 'concrete-patios',
     navGroup: 'Concrete',
     navLabel: 'Concrete Patios',
-    title: 'Concrete Patio Contractors Knoxville TN | Custom Patios | Paramount',
+    title: 'Concrete Patio Contractors Knoxville TN | Custom Patios | Paramount Design & Build',
     metaDescription:
       'Concrete patio design and installation in Knoxville, TN — broom, stamped and decorative finishes with proper drainage. Call (865) 237-9770.',
     h1: 'Concrete Patios in Knoxville, TN',
@@ -291,7 +291,7 @@ export const services: Service[] = [
       },
     ],
     costNote:
-      'Concrete patios in Knoxville typically run about $12 per square foot for a broom or troweled finish and upwards of $18–$20 for stamped/decorative. Size and access, whether the pour has to be pumped, grading, drainage and mix upgrades like fiber or wire mesh affect the final number.',
+      'Concrete patios in Knoxville typically run about $16–$17 per square foot for a broom or troweled finish and upwards of $22–$26 for stamped/decorative. Size and access, whether the pour has to be pumped, grading, drainage and mix upgrades like fiber or wire mesh affect the final number.',
     faqs: [
       {
         q: 'Is a concrete patio cheaper than pavers?',
@@ -310,7 +310,7 @@ export const services: Service[] = [
     photoFolder: 'stamped-concrete',
     navGroup: 'Concrete',
     navLabel: 'Decorative & Stamped',
-    title: 'Stamped & Decorative Concrete Knoxville TN | Patios & Driveways | Paramount',
+    title: 'Stamped & Decorative Concrete Knoxville TN | Patios & Driveways | Paramount Design & Build',
     metaDescription:
       'Premium stamped and decorative concrete in Knoxville, TN — stone, slate, brick and wood-plank patterns with color and borders. Call (865) 237-9770.',
     h1: 'Stamped & Decorative Concrete in Knoxville, TN',
@@ -339,7 +339,7 @@ export const services: Service[] = [
       },
     ],
     costNote:
-      'Stamped, stained and decorative concrete in Knoxville typically runs upwards of $18–$20 per square foot depending on pattern complexity, number of colors and borders — still well below the installed cost of natural stone or pavers.',
+      'Stamped, stained and decorative concrete in Knoxville typically runs upwards of $22–$26 per square foot depending on pattern complexity, number of colors and borders — still well below the installed cost of natural stone or pavers.',
     faqs: [
       {
         q: 'Does stamped concrete crack?',
@@ -362,7 +362,7 @@ export const services: Service[] = [
     parent: 'concrete',
     navGroup: 'Concrete',
     navLabel: 'Sidewalks & Walkways',
-    title: 'Concrete Sidewalks & Walkways Knoxville TN | Paramount',
+    title: 'Concrete Sidewalks & Walkways Knoxville TN | Paramount Design & Build',
     metaDescription:
       'Concrete sidewalk and walkway installation in Knoxville, TN — safe, level, properly-drained paths and steps. Call (865) 237-9770.',
     h1: 'Concrete Sidewalks & Walkways in Knoxville, TN',
@@ -427,7 +427,7 @@ export const services: Service[] = [
       },
     ],
     costNote:
-      'Concrete slabs in Knoxville generally run about $12 per square foot depending on thickness, reinforcement (fiber, wire mesh or rebar), footings, site access and prep. Thicker load-bearing slabs and higher-PSI mixes cost more.',
+      'Concrete slabs in Knoxville generally run about $16–$17 per square foot depending on thickness, reinforcement (fiber, wire mesh or rebar), footings, site access and prep. Thicker load-bearing slabs and higher-PSI mixes cost more.',
     faqs: [
       {
         q: 'How thick should a concrete slab be?',
@@ -441,7 +441,7 @@ export const services: Service[] = [
     parent: 'concrete',
     navGroup: 'Concrete',
     navLabel: 'Pool Decks',
-    title: 'Concrete Pool Decks Knoxville TN | Stamped & Slip-Resistant | Paramount',
+    title: 'Concrete Pool Decks Knoxville TN | Stamped & Slip-Resistant | Paramount Design & Build',
     metaDescription:
       'Concrete pool deck installation in Knoxville, TN — stamped, decorative and slip-resistant finishes that drain away from the pool. Call (865) 237-9770.',
     h1: 'Concrete Pool Decks in Knoxville, TN',
@@ -463,7 +463,7 @@ export const services: Service[] = [
       },
     ],
     costNote:
-      'Concrete pool decks in Knoxville typically run about $12 per square foot for a broom or textured finish and upwards of $18–$20 for stamped/decorative, depending on finish, size, access and drainage detailing.',
+      'Concrete pool decks in Knoxville typically run about $16–$17 per square foot for a broom or textured finish and upwards of $22–$26 for stamped/decorative, depending on finish, size, access and drainage detailing.',
     faqs: [
       {
         q: 'Is stamped concrete too slippery for a pool deck?',
@@ -479,7 +479,7 @@ export const services: Service[] = [
     navLabel: 'Concrete Repair',
     hideFromMenus: true,
     noindex: true,
-    title: 'Concrete Repair Knoxville TN | Driveway & Slab Repair | Paramount',
+    title: 'Concrete Repair Knoxville TN | Driveway & Slab Repair | Paramount Design & Build',
     metaDescription:
       'Concrete section replacement in Knoxville, TN — we rebuild cracked, sunken and heaved sections on a proper base so they last. Call (865) 237-9770.',
     h1: 'Concrete Repair in Knoxville, TN',
@@ -546,7 +546,7 @@ export const services: Service[] = [
     parent: 'concrete',
     navGroup: 'Concrete',
     navLabel: 'Basketball Courts',
-    title: 'Concrete Basketball Courts Knoxville TN | Backyard Courts | Paramount',
+    title: 'Concrete Basketball Courts Knoxville TN | Backyard Courts | Paramount Design & Build',
     metaDescription:
       'Concrete basketball court slabs in Knoxville, TN — flat, level and crack-resistant, for a backyard half or full court. Call (865) 237-9770.',
     h1: 'Concrete Basketball Courts in Knoxville, TN',
@@ -577,7 +577,7 @@ export const services: Service[] = [
       },
     ],
     costNote:
-      'A basketball court is priced mainly by the size and thickness of the slab — reinforced, troweled concrete runs about $12 per square foot, so even a 30′ × 30′ half-court is a sizable pour. The acrylic court coating, lines and hoop are separate (usually added by a court-surfacing specialist). We give an itemized number for the concrete after measuring your yard.',
+      'A basketball court is priced mainly by the size and thickness of the slab — reinforced, troweled concrete runs about $16–$17 per square foot, so even a 30′ × 30′ half-court is a sizable pour. The acrylic court coating, lines and hoop are separate (usually added by a court-surfacing specialist). We give an itemized number for the concrete after measuring your yard.',
     faqs: [
       {
         q: 'How thick should a backyard basketball court be?',
@@ -607,7 +607,7 @@ export const services: Service[] = [
     parent: 'concrete',
     navGroup: 'Concrete',
     navLabel: 'Pickleball Courts',
-    title: 'Concrete Pickleball Courts Knoxville TN | Backyard Courts | Paramount',
+    title: 'Concrete Pickleball Courts Knoxville TN | Backyard Courts | Paramount Design & Build',
     metaDescription:
       'Concrete pickleball court slabs in Knoxville, TN — flat, true and crack-resistant, sized for a regulation backyard court. Call (865) 237-9770.',
     h1: 'Concrete Pickleball Courts in Knoxville, TN',
@@ -637,7 +637,7 @@ export const services: Service[] = [
       },
     ],
     costNote:
-      'The slab for a pickleball court is priced by its size and thickness — reinforced, troweled concrete runs about $12 per square foot, and a full court with buffer is a large pour. The acrylic surface, net posts and lines are separate (added by a court-surfacing specialist). We measure your space and give an itemized number for the concrete.',
+      'The slab for a pickleball court is priced by its size and thickness — reinforced, troweled concrete runs about $16–$17 per square foot, and a full court with buffer is a large pour. The acrylic surface, net posts and lines are separate (added by a court-surfacing specialist). We measure your space and give an itemized number for the concrete.',
     faqs: [
       {
         q: 'What size slab do I need for a pickleball court?',
@@ -663,7 +663,7 @@ export const services: Service[] = [
     parent: 'concrete',
     navGroup: 'Concrete',
     navLabel: 'Garage Foundations',
-    title: 'Garage Foundations & Slabs Knoxville TN | Concrete | Paramount',
+    title: 'Garage Foundations & Slabs Knoxville TN | Concrete | Paramount Design & Build',
     metaDescription:
       'Concrete garage foundations and slabs in Knoxville, TN — thickened-edge slabs and footings engineered to resist cracking. Call (865) 237-9770.',
     h1: 'Garage Foundations & Slabs in Knoxville, TN',
@@ -700,7 +700,7 @@ export const services: Service[] = [
       },
     ],
     costNote:
-      'Garage slabs and foundations are priced by the project — size, thickness, footings, reinforcement, site access and excavation all factor in. As a rough guide the flatwork runs about $12 per square foot, with footings and thickened edges adding to that. We measure the site and give you an itemized number.',
+      'Garage slabs and foundations are priced by the project — size, thickness, footings, reinforcement, site access and excavation all factor in. As a rough guide the flatwork runs about $16–$17 per square foot, with footings and thickened edges adding to that. We measure the site and give you an itemized number.',
     faqs: [
       {
         q: 'How thick should a garage slab be?',
@@ -726,7 +726,7 @@ export const services: Service[] = [
     parent: 'concrete',
     navGroup: 'Concrete',
     navLabel: 'Pole Barn Foundations',
-    title: 'Pole Barn Foundations & Slabs Knoxville TN | Concrete | Paramount',
+    title: 'Pole Barn Foundations & Slabs Knoxville TN | Concrete | Paramount Design & Build',
     metaDescription:
       'Concrete pole barn foundations and slabs in Knoxville, TN — post footings, piers and flat interior slabs for post-frame buildings. Call (865) 237-9770.',
     h1: 'Pole Barn Foundations & Slabs in Knoxville, TN',
@@ -763,7 +763,7 @@ export const services: Service[] = [
       },
     ],
     costNote:
-      'Pole barn foundations and slabs are priced by the project — the number of post footings, the slab size and thickness, reinforcement, site access and grading all factor in. As a rough guide the interior flatwork runs about $12 per square foot, with footings and piers added separately. We measure the site and give you an itemized number.',
+      'Pole barn foundations and slabs are priced by the project — the number of post footings, the slab size and thickness, reinforcement, site access and grading all factor in. As a rough guide the interior flatwork runs about $16–$17 per square foot, with footings and piers added separately. We measure the site and give you an itemized number.',
     faqs: [
       {
         q: 'How thick should a pole barn slab be?',
@@ -791,7 +791,7 @@ export const services: Service[] = [
     isHub: true,
     navGroup: 'Pavers',
     navLabel: 'Pavers (overview)',
-    title: 'Paver Installation Knoxville TN | Patios, Driveways & Walkways | Paramount',
+    title: 'Paver Installation Knoxville TN | Patios, Driveways & Walkways | Paramount Design & Build',
     metaDescription:
       'Paver installation in Knoxville, TN — Belgard & Techo-Bloc patios, driveways, walkways and pool decks built to last. Call (865) 237-9770.',
     h1: 'Paver Installation in Knoxville, TN',
@@ -844,7 +844,7 @@ export const services: Service[] = [
     photoFolder: 'pavers',
     navGroup: 'Pavers',
     navLabel: 'Paver Patios',
-    title: 'Paver Patios Knoxville TN | Custom Belgard & Techo-Bloc Patios | Paramount',
+    title: 'Paver Patios Knoxville TN | Custom Belgard & Techo-Bloc Patios | Paramount Design & Build',
     metaDescription:
       'Paver patio design and installation in Knoxville, TN — Belgard & Techo-Bloc patios built on a deep compacted base. Call (865) 237-9770.',
     h1: 'Paver Patios in Knoxville, TN',
@@ -893,7 +893,7 @@ export const services: Service[] = [
     parent: 'pavers',
     navGroup: 'Pavers',
     navLabel: 'Paver Driveways',
-    title: 'Paver Driveways Knoxville TN | Installation | Paramount',
+    title: 'Paver Driveways Knoxville TN | Installation | Paramount Design & Build',
     metaDescription:
       'Paver driveway installation in Knoxville, TN — drainable interlocking driveways that flex with our soil and last 50+ years. Call (865) 237-9770.',
     h1: 'Paver Driveways in Knoxville, TN',
@@ -941,7 +941,7 @@ export const services: Service[] = [
     parent: 'pavers',
     navGroup: 'Pavers',
     navLabel: 'Paver Walkways',
-    title: 'Paver Walkways Knoxville TN | Paths & Steps | Paramount',
+    title: 'Paver Walkways Knoxville TN | Paths & Steps | Paramount Design & Build',
     metaDescription:
       'Paver walkway and pathway installation in Knoxville, TN — durable, elegant paths and steps that flex with the ground and never crack. Call (865) 237-9770.',
     h1: 'Paver Walkways in Knoxville, TN',
@@ -977,7 +977,7 @@ export const services: Service[] = [
     parent: 'pavers',
     navGroup: 'Pavers',
     navLabel: 'Paver Pool Decks',
-    title: 'Paver Pool Decks Knoxville TN | Cool, Slip-Resistant | Paramount',
+    title: 'Paver Pool Decks Knoxville TN | Cool, Slip-Resistant | Paramount Design & Build',
     metaDescription:
       'Paver pool deck installation in Knoxville, TN — cooler underfoot, slip-resistant, repairable pool decks that drain and last. Call (865) 237-9770.',
     h1: 'Paver Pool Decks in Knoxville, TN',
@@ -1016,7 +1016,7 @@ export const services: Service[] = [
     isHub: true,
     navGroup: 'Hardscapes',
     navLabel: 'Hardscapes (overview)',
-    title: 'Hardscaping Knoxville TN | Retaining Walls, Fire Pits & Walkways | Paramount',
+    title: 'Hardscaping Knoxville TN | Retaining Walls, Fire Pits & Walkways | Paramount Design & Build',
     metaDescription:
       'Hardscaping in Knoxville, TN — retaining walls, walkways, steps and fire pits built as one outdoor living space. Call (865) 237-9770.',
     h1: 'Hardscaping in Knoxville, TN',
@@ -1061,7 +1061,7 @@ export const services: Service[] = [
     isHub: true,
     navGroup: 'Outdoor Living',
     navLabel: 'Outdoor Living (overview)',
-    title: 'Outdoor Living Builder Knoxville TN | Covered Patios, Kitchens & Backyard Builds | Paramount',
+    title: 'Outdoor Living Builder Knoxville TN | Covered Patios, Kitchens & Backyard Builds | Paramount Design & Build',
     metaDescription:
       'Outdoor living builder in Knoxville & East TN: covered patios, pergolas, outdoor kitchens, sport courts and full backyard builds. Call (865) 237-9770.',
     h1: 'Outdoor Living in Knoxville, TN',
@@ -1135,7 +1135,7 @@ export const services: Service[] = [
     parent: 'outdoor-living',
     navGroup: 'Outdoor Living',
     navLabel: 'Patio Covers & Pergolas',
-    title: 'Covered Patios & Pergolas Knoxville TN | Kit & Custom | Paramount',
+    title: 'Covered Patios & Pergolas Knoxville TN | Kit & Custom | Paramount Design & Build',
     metaDescription:
       'Covered patios and pergolas in Knoxville, TN, engineered for wind and snow load, with slab, footings and lighting built in. Call (865) 237-9770.',
     h1: 'Covered Patios & Pergolas in Knoxville, TN',
@@ -1206,7 +1206,7 @@ export const services: Service[] = [
     parent: 'outdoor-living',
     navGroup: 'Outdoor Living',
     navLabel: 'Outdoor Kitchens',
-    title: 'Outdoor Kitchens Knoxville TN | Grill Islands to Full Builds | Paramount',
+    title: 'Outdoor Kitchens Knoxville TN | Grill Islands to Full Builds | Paramount Design & Build',
     metaDescription:
       'Outdoor kitchens in Knoxville & East TN: grill stations to full masonry kitchens with gas, water and power, built for freeze-thaw. Call (865) 237-9770.',
     h1: 'Outdoor Kitchens in Knoxville, TN',
@@ -1273,7 +1273,7 @@ export const services: Service[] = [
     parent: 'outdoor-living',
     navGroup: 'Outdoor Living',
     navLabel: 'Backyard Sport Courts',
-    title: 'Backyard Sport Courts Knoxville TN | Basketball & Multi-Sport | Paramount',
+    title: 'Backyard Sport Courts Knoxville TN | Basketball & Multi-Sport | Paramount Design & Build',
     metaDescription:
       'Backyard basketball and sport courts in Knoxville & East TN, built with the patio, cover and grill area as one project. Call (865) 237-9770.',
     h1: 'Backyard Sport Courts in Knoxville, TN',
@@ -1301,7 +1301,7 @@ export const services: Service[] = [
       {
         h2: 'Designed for how the family actually uses it',
         body: [
-          'Court orientation, run-out space, where the seating goes, where the goal and lights sit — these are design decisions, and they’re the difference between a court that gets used daily and one that gets used twice. We work them out on site as part of the plan, then build the whole thing on one contract with one crew.',
+          'Court orientation, run-out space, where the seating goes, where the goal and lights sit — these are design decisions, and they’re the difference between a court that gets used daily and one that gets used twice. We work them out on site as part of the plan, then build the whole thing as one project on one contract.',
         ],
       },
     ],
@@ -1314,7 +1314,7 @@ export const services: Service[] = [
       },
       {
         q: 'Can you build on a sloped lot?',
-        a: 'Yes — that’s most of East Tennessee. It usually means cut-and-fill, sometimes a retaining wall on the high side, and a drainage plan. We build the walls and drainage in-house, so it’s one crew and one contract.',
+        a: 'Yes — that’s most of East Tennessee. It usually means cut-and-fill, sometimes a retaining wall on the high side, and a drainage plan. We handle the walls and drainage as part of the same project, so it’s one plan and one point of contact instead of coordinating two trades.',
       },
       {
         q: 'Can the court do more than basketball?',
@@ -1333,7 +1333,7 @@ export const services: Service[] = [
     parent: 'outdoor-living',
     navGroup: 'Outdoor Living',
     navLabel: 'Full Backyard Builds',
-    title: 'Full Backyard Builds Knoxville TN | Complete Outdoor Transformations | Paramount',
+    title: 'Full Backyard Builds Knoxville TN | Complete Outdoor Transformations | Paramount Design & Build',
     metaDescription:
       'Full backyard builds in Knoxville & East TN — design, grading, hardscape, covers, outdoor kitchens and lighting as one project. Call (865) 237-9770.',
     h1: 'Full Backyard Builds in Knoxville, TN',
@@ -1342,7 +1342,7 @@ export const services: Service[] = [
     primaryKeyword: 'backyard renovation Knoxville TN',
     intro: [
       'A full backyard build is what happens when you stop adding one project at a time and design the whole space at once. Instead of a patio this year, a wall next year and a cover someday, we plan the finished backyard up front — how it drains, how you move through it, where you gather — then build it in one coordinated project.',
-      'This is our flagship work, and it’s where doing everything in-house pays off. Grading, drainage, concrete, pavers, walls, covered structures, an outdoor kitchen and lighting are all one crew and one plan — no coordinating three contractors who each blame the other when something doesn’t line up.',
+      'This is our flagship work, and it’s where one company, one plan and one point of contact pays off. Grading, drainage, concrete, pavers, walls, covered structures, an outdoor kitchen and lighting are planned together and managed by us — so you’re not coordinating three contractors who each blame the other when something doesn’t line up.',
     ],
     sections: [
       {
@@ -1390,8 +1390,8 @@ export const services: Service[] = [
         a: 'Yes — and on our sloped, clay lots it’s the part that makes or breaks everything above it. We plan grading and drainage first so the finished space stays level, dry and usable for decades.',
       },
       {
-        q: 'Is it really one crew for everything?',
-        a: 'Yes. Concrete, pavers, walls, structures, the kitchen and lighting are all handled in-house on one contract. That’s the whole advantage of a full build — no finger-pointing between separate contractors when pieces don’t line up.',
+        q: 'Do I deal with one company or a bunch of contractors?',
+        a: 'One company. We design the whole project and manage the trades on it, so it’s one plan, one contract and one point of contact — no finger-pointing between separate contractors when pieces don’t line up.',
       },
     ],
     related: ['outdoor-living', 'outdoor-living/patio-covers', 'outdoor-living/outdoor-kitchens', 'outdoor-living/sport-courts', 'retaining-walls', 'pavers/patios'],
@@ -1401,7 +1401,7 @@ export const services: Service[] = [
     parent: 'hardscapes',
     navGroup: 'Hardscapes',
     navLabel: 'Retaining Walls',
-    title: 'Retaining Walls Knoxville TN | Design & Installation | Paramount',
+    title: 'Retaining Walls Knoxville TN | Design & Installation | Paramount Design & Build',
     metaDescription:
       'Retaining wall design and installation in Knoxville, TN — block, boulder and stone walls with drainage that won’t bulge or fail. Call (865) 237-9770.',
     h1: 'Retaining Walls in Knoxville, TN',
@@ -1456,7 +1456,7 @@ export const services: Service[] = [
     parent: 'hardscapes',
     navGroup: 'Hardscapes',
     navLabel: 'Fire Pits',
-    title: 'Fire Pits Knoxville TN | Custom Fire Pit Builders | Paramount',
+    title: 'Fire Pits Knoxville TN | Custom Fire Pit Builders | Paramount Design & Build',
     metaDescription:
       'Fire pit design and installation in Knoxville, TN — wood-burning and gas, block, stone and paver fire features. Call (865) 237-9770.',
     h1: 'Fire Pits in Knoxville, TN',
@@ -1497,7 +1497,7 @@ export const services: Service[] = [
     parent: 'hardscapes',
     navGroup: 'Hardscapes',
     navLabel: 'Walkways & Steps',
-    title: 'Walkways & Stone Steps Knoxville TN | Hardscape Paths | Paramount',
+    title: 'Walkways & Stone Steps Knoxville TN | Hardscape Paths | Paramount Design & Build',
     metaDescription:
       'Walkways and stone steps in Knoxville, TN — paver, natural stone and flagstone paths and stairs that handle slopes safely. Call (865) 237-9770.',
     h1: 'Walkways & Stone Steps in Knoxville, TN',

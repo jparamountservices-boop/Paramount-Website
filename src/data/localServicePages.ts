@@ -34,7 +34,7 @@ export interface LocalServicePage {
 }
 
 const CONCRETE_COST =
-  'Concrete flatwork in this area runs about $12 per square foot for a broom or troweled finish and upwards of $18–$20 for stamped or stained decorative work. Size and access, whether the pour has to be pumped, the mix (PSI and fiber) and upgrades like wire mesh all affect the final number. We give itemized estimates.';
+  'Concrete flatwork in this area runs about $16–$17 per square foot for a broom or troweled finish and upwards of $22–$26 for stamped or stained decorative work. Size and access, whether the pour has to be pumped, the mix (PSI and fiber) and upgrades like wire mesh all affect the final number. We give itemized estimates.';
 
 const PAVER_COST =
   'Paver patios generally run about $25–$35 per square foot installed and paver driveways $45–$55, depending on the paver, pattern and base work. Walkways and steps are priced by the project rather than a flat per-foot rate. We give itemized estimates after seeing the space.';
@@ -55,7 +55,7 @@ const OUTDOOR_LIVING_RELATED = [
   'retaining-walls',
 ];
 const OUTDOOR_LIVING_COST =
-  'Outdoor living is custom work, priced by the plan — the patio, the cover, a kitchen or grill station, walls and lighting each carry their own range, and how they combine sets the total. Projects start at $4,000, and you get an itemized proposal after a phone consultation. Call or text (865) 237-9770 with a few photos for a ballpark.';
+  'Outdoor living is custom work, priced by the plan — the patio, the cover, a kitchen or grill station, walls and lighting each carry their own range, and how they combine sets the total. Projects start at $5,000, and you get an itemized proposal after a phone consultation. Call or text (865) 237-9770 with a few photos for a ballpark.';
 
 export const localServicePages: LocalServicePage[] = [
   /* ============================ KNOXVILLE ============================ */
@@ -66,7 +66,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Knoxville',
     county: 'Knox County',
     areaSlug: 'knoxville',
-    title: 'Knoxville Concrete Contractor | Driveways, Patios & Slabs | Paramount',
+    title: 'Knoxville Concrete Contractor | Driveways, Patios & Slabs | Paramount Design & Build',
     metaDescription:
       'Concrete driveways, patios, stamped work, and slabs in Knoxville, TN, built for clay soil and freeze-thaw winters. Call (865) 237-9770.',
     h1: 'Concrete Contractor in Knoxville, TN',
@@ -100,7 +100,7 @@ export const localServicePages: LocalServicePage[] = [
     faqs: [
       {
         q: 'How much does a concrete driveway cost in Knoxville?',
-        a: 'A standard broom-finish concrete driveway in Knoxville runs about $12 per square foot, and a typical two-car driveway often lands between $6,000 and $10,000 depending on size, access, tear-out, drainage and mix upgrades. We measure your site and give you an itemized number.',
+        a: 'A standard broom-finish concrete driveway in Knoxville runs about $16–$17 per square foot, and a typical two-car driveway often lands between $9,500 and $13,500 depending on size, access, tear-out, drainage and mix upgrades. We measure your site and give you an itemized number.',
       },
       {
         q: 'Do you replace old, cracked concrete in older Knoxville neighborhoods?',
@@ -116,7 +116,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Knoxville',
     county: 'Knox County',
     areaSlug: 'knoxville',
-    title: 'Paver Patios & Driveways Knoxville TN | Belgard & Techo-Bloc | Paramount',
+    title: 'Paver Patios & Driveways Knoxville TN | Belgard & Techo-Bloc | Paramount Design & Build',
     metaDescription:
       'Paver patios, driveways and walkways in Knoxville, TN — Belgard & Techo-Bloc on a deep base that flexes with our clay. Call (865) 237-9770.',
     h1: 'Paver Patios & Driveways in Knoxville, TN',
@@ -163,7 +163,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'West Knoxville',
     county: 'Knox County',
     areaSlug: 'west-knoxville',
-    title: 'Concrete Contractor West Knoxville TN | Driveways & Patios | Paramount',
+    title: 'Concrete Contractor West Knoxville TN | Driveways & Patios | Paramount Design & Build',
     metaDescription:
       'Concrete driveways, patios and stamped concrete in West Knoxville, TN — Hardin Valley, Cedar Bluff, Bluegrass and Northshore. Call (865) 237-9770.',
     h1: 'Concrete Contractor in West Knoxville, TN',
@@ -208,7 +208,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'West Knoxville',
     county: 'Knox County',
     areaSlug: 'west-knoxville',
-    title: 'Paver Patios & Driveways West Knoxville TN | Paramount',
+    title: 'Paver Patios & Driveways West Knoxville TN | Paramount Design & Build',
     metaDescription:
       'Paver patios, driveways and walkways in West Knoxville, TN — Hardin Valley, Cedar Bluff and Northshore. Belgard & Techo-Bloc. Call (865) 237-9770.',
     h1: 'Paver Patios & Driveways in West Knoxville, TN',
@@ -255,7 +255,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Farragut',
     county: 'Knox County',
     areaSlug: 'farragut',
-    title: 'Concrete Contractor Farragut TN | Driveways & Decorative Concrete | Paramount',
+    title: 'Concrete Contractor Farragut TN | Driveways & Decorative Concrete | Paramount Design & Build',
     metaDescription:
       'Concrete driveways, patios and stamped concrete in Farragut, TN — built to the standard the neighborhood and HOA expect. Call (865) 237-9770.',
     h1: 'Concrete Contractor in Farragut, TN',
@@ -300,7 +300,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Farragut',
     county: 'Knox County',
     areaSlug: 'farragut',
-    title: 'Paver Patios & Driveways Farragut TN | Premium Outdoor Living | Paramount',
+    title: 'Paver Patios & Driveways Farragut TN | Premium Outdoor Living | Paramount Design & Build',
     metaDescription:
       'Premium paver patios, driveways and outdoor living in Farragut, TN — Belgard & Techo-Bloc built to a lasting standard. Call (865) 237-9770.',
     h1: 'Paver Patios & Driveways in Farragut, TN',
@@ -347,7 +347,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Maryville',
     county: 'Blount County',
     areaSlug: 'maryville',
-    title: 'Concrete Contractor Maryville TN | Driveways & Patios | Paramount',
+    title: 'Concrete Contractor Maryville TN | Driveways & Patios | Paramount Design & Build',
     metaDescription:
       'Concrete driveways, patios and stamped concrete in Maryville, TN and Blount County. Built for foothills terrain. Call (865) 237-9770.',
     h1: 'Concrete Contractor in Maryville, TN',
@@ -392,7 +392,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Maryville',
     county: 'Blount County',
     areaSlug: 'maryville',
-    title: 'Paver Patios & Driveways Maryville TN | Paramount',
+    title: 'Paver Patios & Driveways Maryville TN | Paramount Design & Build',
     metaDescription:
       'Paver patios, driveways and walkways in Maryville, TN — Belgard & Techo-Bloc built for foothills lots that move. Call (865) 237-9770.',
     h1: 'Paver Patios & Driveways in Maryville, TN',
@@ -439,7 +439,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Alcoa',
     county: 'Blount County',
     areaSlug: 'alcoa',
-    title: 'Concrete Contractor Alcoa TN | Driveways & Patios | Paramount',
+    title: 'Concrete Contractor Alcoa TN | Driveways & Patios | Paramount Design & Build',
     metaDescription:
       'Concrete driveways, patios and slabs in Alcoa, TN — near Springbrook, the Alcoa Highway corridor and McGhee Tyson. Call (865) 237-9770.',
     h1: 'Concrete Contractor in Alcoa, TN',
@@ -484,7 +484,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Alcoa',
     county: 'Blount County',
     areaSlug: 'alcoa',
-    title: 'Paver Patios & Driveways Alcoa TN | Paramount',
+    title: 'Paver Patios & Driveways Alcoa TN | Paramount Design & Build',
     metaDescription:
       'Paver patios, driveways and walkways in Alcoa, TN — Belgard & Techo-Bloc installed on a base built to last. Call (865) 237-9770.',
     h1: 'Paver Patios & Driveways in Alcoa, TN',
@@ -531,7 +531,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Louisville',
     county: 'Blount County',
     areaSlug: 'louisville',
-    title: 'Concrete Contractor Louisville TN | Driveways & Patios | Paramount',
+    title: 'Concrete Contractor Louisville TN | Driveways & Patios | Paramount Design & Build',
     metaDescription:
       'Concrete driveways, patios and decorative concrete in Louisville, TN on Fort Loudoun Lake. Built for sloped, waterfront lots. Call (865) 237-9770.',
     h1: 'Concrete Contractor in Louisville, TN',
@@ -576,7 +576,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Louisville',
     county: 'Blount County',
     areaSlug: 'louisville',
-    title: 'Paver Patios & Lakeside Outdoor Living Louisville TN | Paramount',
+    title: 'Paver Patios & Lakeside Outdoor Living Louisville TN | Paramount Design & Build',
     metaDescription:
       'Paver patios, driveways and lakeside outdoor living in Louisville, TN on Fort Loudoun Lake. Built for sloped waterfront lots. Call (865) 237-9770.',
     h1: 'Paver Patios & Outdoor Living in Louisville, TN',
@@ -623,7 +623,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Oak Ridge',
     county: 'Anderson County',
     areaSlug: 'oak-ridge',
-    title: 'Concrete Contractor Oak Ridge TN | Driveways & Patios | Paramount',
+    title: 'Concrete Contractor Oak Ridge TN | Driveways & Patios | Paramount Design & Build',
     metaDescription:
       'Concrete driveways, patios and replacement concrete in Oak Ridge, TN — built for the city’s ridge lots and older homes. Call (865) 237-9770.',
     h1: 'Concrete Contractor in Oak Ridge, TN',
@@ -668,7 +668,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Oak Ridge',
     county: 'Anderson County',
     areaSlug: 'oak-ridge',
-    title: 'Paver Patios & Driveways Oak Ridge TN | Paramount',
+    title: 'Paver Patios & Driveways Oak Ridge TN | Paramount Design & Build',
     metaDescription:
       'Paver patios, driveways and walkways in Oak Ridge, TN — Belgard & Techo-Bloc built to flex with ridge-lot ground movement. Call (865) 237-9770.',
     h1: 'Paver Patios & Driveways in Oak Ridge, TN',
@@ -715,7 +715,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Clinton',
     county: 'Anderson County',
     areaSlug: 'clinton',
-    title: 'Concrete Contractor Clinton TN | Driveways & Patios | Paramount',
+    title: 'Concrete Contractor Clinton TN | Driveways & Patios | Paramount Design & Build',
     metaDescription:
       'Concrete driveways, patios and slabs in Clinton, TN and Anderson County — including riverside and rural lots. Call (865) 237-9770.',
     h1: 'Concrete Contractor in Clinton, TN',
@@ -760,7 +760,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Clinton',
     county: 'Anderson County',
     areaSlug: 'clinton',
-    title: 'Paver Patios & Driveways Clinton TN | Paramount',
+    title: 'Paver Patios & Driveways Clinton TN | Paramount Design & Build',
     metaDescription:
       'Paver patios, driveways and walkways in Clinton, TN and Anderson County — Belgard & Techo-Bloc built to last. Call (865) 237-9770.',
     h1: 'Paver Patios & Driveways in Clinton, TN',
@@ -807,7 +807,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Powell',
     county: 'Knox County',
     areaSlug: 'powell',
-    title: 'Concrete Contractor Powell TN | Driveways & Patios | Paramount',
+    title: 'Concrete Contractor Powell TN | Driveways & Patios | Paramount Design & Build',
     metaDescription:
       'Concrete driveways, patios and stamped concrete in Powell, TN — along the Emory Road corridor and North Knox. Call (865) 237-9770.',
     h1: 'Concrete Contractor in Powell, TN',
@@ -852,7 +852,7 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Powell',
     county: 'Knox County',
     areaSlug: 'powell',
-    title: 'Paver Patios & Driveways Powell TN | Paramount',
+    title: 'Paver Patios & Driveways Powell TN | Paramount Design & Build',
     metaDescription:
       'Paver patios, driveways and walkways in Powell, TN and North Knox — Belgard & Techo-Bloc built on a lasting base. Call (865) 237-9770.',
     h1: 'Paver Patios & Driveways in Powell, TN',
@@ -899,9 +899,9 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Lenoir City',
     county: 'Loudon County',
     areaSlug: 'lenoir-city',
-    title: 'Paver Patios & Driveways in Lenoir City, TN | Paramount',
+    title: 'Paver Patios & Driveways in Lenoir City, TN | Paramount Design & Build',
     metaDescription:
-      'Paver patios, walkways and driveways in Lenoir City, TN and Loudon County. Projects start at $4,000. Call or text (865) 237-9770.',
+      'Paver patios, walkways and driveways in Lenoir City, TN and Loudon County. Projects start at $5,000. Call or text (865) 237-9770.',
     h1: 'Paver Patios & Walkways in Lenoir City, TN',
     heroSubhead:
       'Paver patios, walkways and driveways built for lake lots and hillside yards around Lenoir City and Tellico.',
@@ -929,7 +929,7 @@ export const localServicePages: LocalServicePage[] = [
       },
     ],
     costNote:
-      'Paver patios generally run about $25–$35 per square foot installed and paver driveways $45–$55, with walkways and steps priced by the project. Projects start at $4,000. Call or text (865) 237-9770 a few photos and we’ll give you a ballpark over the phone.',
+      'Paver patios generally run about $25–$35 per square foot installed and paver driveways $45–$55, with walkways and steps priced by the project. Projects start at $5,000. Call or text (865) 237-9770 a few photos and we’ll give you a ballpark over the phone.',
     faqs: [
       {
         q: 'Do you need to come out first?',
@@ -937,7 +937,7 @@ export const localServicePages: LocalServicePage[] = [
       },
       {
         q: 'How much does a paver patio cost in Lenoir City?',
-        a: 'Most paver patios run about $25–$35 per square foot installed depending on the paver, pattern and base work; projects start at $4,000. We give an itemized number after seeing photos or the space.',
+        a: 'Most paver patios run about $25–$35 per square foot installed depending on the paver, pattern and base work; projects start at $5,000. We give an itemized number after seeing photos or the space.',
       },
     ],
     relatedServices: PAVER_RELATED,
@@ -951,22 +951,22 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Maryville',
     county: 'Blount County',
     areaSlug: 'maryville',
-    title: 'Outdoor Living in Maryville, TN | Patios, Covers & Kitchens | Paramount',
+    title: 'Outdoor Living in Maryville, TN | Patios, Covers & Kitchens | Paramount Design & Build',
     metaDescription:
-      'Paver patios, covered patios, outdoor kitchens and retaining walls in Maryville and Blount County. Projects start at $4,000. Call (865) 237-9770.',
+      'Paver patios, covered patios, outdoor kitchens and retaining walls in Maryville and Blount County. Projects start at $5,000. Call (865) 237-9770.',
     h1: 'Outdoor Living in Maryville, TN',
     heroSubhead:
       'Covered patios, outdoor kitchens, paver patios and the retaining walls that make a hilly Blount County lot usable.',
     primaryKeyword: 'outdoor living Maryville TN',
     intro: [
       'Maryville and the rest of Blount County are hilly — which is exactly why outdoor living here is as much about walls and grading as the patio on top. Before we build the space you’ll actually use, we carve a level, well-drained one out of the slope. We design and build complete outdoor living spaces across Maryville, Alcoa and Blount County.',
-      'A full project ties the pieces together: a paver or concrete patio, a cover over it, a kitchen or grill station, a fire feature, and the retaining walls and drainage that hold it all in place. We plan the whole space first, then build it as one project with one crew.',
+      'A full project ties the pieces together: a paver or concrete patio, a cover over it, a kitchen or grill station, a fire feature, and the retaining walls and drainage that hold it all in place. We plan the whole space first, then build it as one project — one plan, one point of contact.',
     ],
     sections: [
       {
         h2: 'Walls first, then the patio',
         body: [
-          'On a Maryville slope, the retaining wall under a patio isn’t an add-on — it’s what makes the patio possible. We build the wall, backfill and drainage to hold the grade, then build the living space on top so nothing settles or slides. Doing both in-house means one crew and one plan instead of coordinating two trades.',
+          'On a Maryville slope, the retaining wall under a patio isn’t an add-on — it’s what makes the patio possible. We build the wall, backfill and drainage to hold the grade, then build the living space on top so nothing settles or slides. Doing both as one project means one plan and one point of contact instead of coordinating two trades.',
         ],
       },
       {
@@ -984,7 +984,7 @@ export const localServicePages: LocalServicePage[] = [
     faqs: [
       {
         q: 'Can you build on a steep Maryville lot?',
-        a: 'Yes — most of our Blount County projects involve some cut-and-fill and a retaining wall to create level, usable space. We handle the walls, drainage and grading in-house as part of the build.',
+        a: 'Yes — most of our Blount County projects involve some cut-and-fill and a retaining wall to create level, usable space. We handle the walls, drainage and grading as part of the same project.',
       },
       {
         q: 'Do you need to come out first?',
@@ -1002,16 +1002,16 @@ export const localServicePages: LocalServicePage[] = [
     city: 'Farragut',
     county: 'Knox County',
     areaSlug: 'farragut',
-    title: 'Outdoor Living in Farragut, TN | Patios, Covers & Kitchens | Paramount',
+    title: 'Outdoor Living in Farragut, TN | Patios, Covers & Kitchens | Paramount Design & Build',
     metaDescription:
-      'Covered patios, outdoor kitchens and full backyard builds in Farragut, TN. Projects start at $4,000. Call or text (865) 237-9770.',
+      'Covered patios, outdoor kitchens and full backyard builds in Farragut, TN. Projects start at $5,000. Call or text (865) 237-9770.',
     h1: 'Outdoor Living in Farragut, TN',
     heroSubhead:
       'Covered patios, outdoor kitchens and designed backyard rooms for Farragut and West Knox.',
     primaryKeyword: 'outdoor living Farragut TN',
     intro: [
       'Farragut homeowners tend to want the whole backyard to work together — a covered patio you can use in the rain, a real outdoor kitchen, a fire feature, and lighting that keeps it usable after dark. That’s our favorite kind of project, and we design and build it as one space, not a pile of separate add-ons.',
-      'In neighborhoods like Fox Den, Village Green and Concord, the finish details are the point: material matching, clean rooflines on covers, integrated kitchens, and hardscape that reads as designed. We plan the full space first, then build it with one crew.',
+      'In neighborhoods like Fox Den, Village Green and Concord, the finish details are the point: material matching, clean rooflines on covers, integrated kitchens, and hardscape that reads as designed. We plan the full space first, then build it as one project — one point of contact.',
     ],
     sections: [
       {
@@ -1053,9 +1053,9 @@ export const localServicePages: LocalServicePage[] = [
     city: 'West Knoxville',
     county: 'Knox County',
     areaSlug: 'west-knoxville',
-    title: 'Outdoor Living in West Knoxville, TN | Paramount',
+    title: 'Outdoor Living in West Knoxville, TN | Paramount Design & Build',
     metaDescription:
-      'Covered patios, outdoor kitchens and backyard builds in West Knoxville, TN. Projects start at $4,000. Call or text (865) 237-9770.',
+      'Covered patios, outdoor kitchens and backyard builds in West Knoxville, TN. Projects start at $5,000. Call or text (865) 237-9770.',
     h1: 'Outdoor Living in West Knoxville, TN',
     heroSubhead:
       'Covered patios, kitchens and backyard builds for West Knox and Hardin Valley.',
@@ -1068,7 +1068,7 @@ export const localServicePages: LocalServicePage[] = [
       {
         h2: 'Built for West Knox lots',
         body: [
-          'Newer West Knoxville and Hardin Valley lots are often graded flat up top with a drop-off behind — which means a retaining wall and real drainage before the patio ever goes in. We build the walls and grading in-house, so the finished space stays level and dry.',
+          'Newer West Knoxville and Hardin Valley lots are often graded flat up top with a drop-off behind — which means a retaining wall and real drainage before the patio ever goes in. We handle the walls and grading as part of the build, so the finished space stays level and dry.',
         ],
       },
       {

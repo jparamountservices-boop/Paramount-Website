@@ -20,7 +20,7 @@ by the linear foot. In the Knoxville area, expect roughly:
 - **Natural stone / boulder wall:** ~$55–$75+ per face sq ft
 - **Taller walls needing geogrid + engineering:** at the higher end and up
 
-A wall 3 ft tall × 30 ft long = 90 face sq ft, so roughly **$4,300–$5,900+** depending on type.
+A wall 3 ft tall × 30 ft long = 90 face sq ft, so roughly **$5,000–$5,900+** depending on type.
 
 ## What drives the price
 

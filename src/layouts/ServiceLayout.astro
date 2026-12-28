@@ -45,7 +45,7 @@ if (service.photoFolder) {
   for (const [p, mod] of entries) {
     const file = p.split('/').pop()!;
     const img = await getImage({ src: mod.default, width: 900, format: 'webp', quality: 78 });
-    photos.push({ src: img.src, alt: `${captionFromFilename(file)} — Paramount Concrete & Hardscapes, Knoxville TN` });
+    photos.push({ src: img.src, alt: `${captionFromFilename(file)} — Paramount Design & Build, Knoxville TN` });
   }
 }
 

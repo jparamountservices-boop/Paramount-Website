@@ -14,17 +14,17 @@ the factors that actually move them.
 
 ## The short answer
 
-In the Knoxville area, a standard broom-finish concrete driveway runs about **$12 per square
-foot installed, with a $4,000 project minimum** — smaller drives cost a little more per foot, because
+In the Knoxville area, a standard broom-finish concrete driveway runs about **$16–$17 per square
+foot installed, with a $5,000 project minimum** — smaller drives cost a little more per foot, because
 mobilizing a crew, equipment and materials has a fixed baseline cost. A typical two-car driveway
-(roughly 600–800 sq ft) usually lands between **$7,000 and $10,000**, depending on thickness,
+(roughly 600–800 sq ft) usually lands between **$9,500 and $13,500**, depending on thickness,
 tear-out, access and site conditions.
 
 Here's a rough guide by size:
 
-- **1-car (about 12′ × 24′, ~290 sq ft):** ~$4,250–$4,700
-- **2-car (about 20′ × 30′, ~600 sq ft):** ~$7,200–$7,900
-- **Long or rural drive (1,000+ sq ft):** $12,000 and up
+- **1-car (about 12′ × 24′, ~290 sq ft):** ~$5,000 (project minimum)
+- **2-car (about 20′ × 30′, ~600 sq ft):** ~$9,600–$10,200
+- **Long or rural drive (1,000+ sq ft):** $16,000 and up
 
 ## What moves the price
 
@@ -38,7 +38,7 @@ Two driveways of the same size can differ by thousands. Here's why:
 - **Site prep, grading & drainage.** Poor drainage is the #1 killer of driveways in our clay soil. If
   your lot needs regrading or a drain line, that adds cost — but skipping it is how driveways fail.
 - **Finish.** A plain broom finish is cheapest. Stamped, stained or decorative finishes run **upwards
-  of $18–$20 per square foot.**
+  of $22–$26 per square foot.**
 - **Access & site conditions.** Steep grades, tight access, or a spot that has to be pumped push the
   number up.
 

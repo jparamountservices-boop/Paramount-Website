@@ -6,6 +6,7 @@
  * Forms → Notifications). On success it redirects to /thank-you/.
  */
 import { services } from '../data/services';
+import { constructionSections } from '../data/construction';
 import { company } from '../data/company';
 
 interface Props {
@@ -22,14 +23,18 @@ interface Props {
 }
 const { compact = false, source, defaultService } = Astro.props;
 
-// Grouped service options — Outdoor Living first (repositioning). Option
-// values stay equal to each service's navLabel so `defaultService` pre-select
-// (used on PPC landing pages) keeps working.
-const optionGroupOrder = ['Outdoor Living', 'Pavers', 'Concrete', 'Hardscapes'] as const;
-const serviceGroups = optionGroupOrder.map((g) => ({
-  label: g,
-  options: services.filter((s) => s.navGroup === g && !s.isHub && !s.hideFromMenus).map((s) => s.navLabel),
-}));
+// Grouped service options — Outdoor Living and Construction first (repositioning).
+// Service-page option values stay equal to each service's navLabel so the
+// `defaultService` pre-select (used on PPC landing pages) keeps working.
+const svcOptions = (g: string) =>
+  services.filter((s) => s.navGroup === g && !s.isHub && !s.hideFromMenus).map((s) => s.navLabel);
+const serviceGroups = [
+  { label: 'Outdoor Living', options: svcOptions('Outdoor Living') },
+  { label: 'Construction', options: constructionSections.map((s) => s.label) },
+  { label: 'Pavers', options: svcOptions('Pavers') },
+  { label: 'Concrete', options: svcOptions('Concrete') },
+  { label: 'Hardscapes', options: svcOptions('Hardscapes') },
+];
 
 const budgetOptions = ['$5,000 – $15,000', '$15,000 – $25,000', '$25,000 – $50,000', '$50,000 – $100,000', '$100,000+'];
 ---
