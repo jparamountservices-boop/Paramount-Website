@@ -102,18 +102,18 @@ const CONTENT = {
 // wall-design landing page. Update the price/date here if the offer changes.
 const WALL_DESIGN = {
   subject: 'Your retaining wall design: here’s what happens next',
-  lead: `Thanks for reaching out. You've locked in our half-off Design &amp; Build Plan: <strong>$200 instead of $400</strong>, and 100% of it comes off your wall when you build with us. When we call, we'll go over your yard, your budget and what you have in mind, so we can make suggestions that actually fit your property.`,
+  lead: `Thanks for reaching out. You've started our Design &amp; Build Plan: <strong>$300</strong>, and 100% of it comes off your wall when you build with us. When we call, we'll go over your yard, your budget and what you have in mind, so we can make suggestions that actually fit your property.`,
   how: `<strong style="color:#e8792b;">What happens next:</strong><br/>
     <strong>1. We call you</strong> within 1 business day to talk through your project.<br/>
     <strong>2. Site visit &amp; design.</strong> We measure, check your soil and drainage, and draw up the plans for your wall.<br/>
-    <strong>3. Your fixed price.</strong> One clear number for the build, with the $200 credited back.<br/>
-    <strong>4. We build.</strong> Designs booked by December 15 get the first build slots after Christmas.`,
+    <strong>3. Your fixed price.</strong> One clear number for the build, with the $300 credited back.<br/>
+    <strong>4. We build.</strong> Winter is a great time for wall work, and we'll talk through timing when we call.`,
   heading: 'What makes our walls different',
   points: [
     `<strong>We plan the water first.</strong> Clean gravel backfill, a drain pipe with a real outlet, and a plan for where the water goes after the wall. Water pressure is what pushes walls over.`,
     `<strong>We build from the bottom up.</strong> A dug-out, compacted stone base so the first course never settles, and geogrid tied back into the hill on taller walls.`,
     `<strong>We check the problems before day one.</strong> Utilities, HOA rules, property lines, tree roots, and whether your wall height needs an engineer (usually over about 4 ft). If it does, we work with a good one.`,
-    `<strong>One team, start to finish.</strong> The same people who design your wall build it. No handing your project off to a sub.`,
+    `<strong>One company, one plan, one point of contact.</strong> We design your wall and run the build from start to finish, so your project is never handed off and you always know who to call.`,
   ],
 };
 

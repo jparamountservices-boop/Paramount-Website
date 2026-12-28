@@ -1301,7 +1301,7 @@ export const services: Service[] = [
       {
         h2: 'Designed for how the family actually uses it',
         body: [
-          'Court orientation, run-out space, where the seating goes, where the goal and lights sit — these are design decisions, and they’re the difference between a court that gets used daily and one that gets used twice. We work them out on site as part of the plan, then build the whole thing on one contract with one crew.',
+          'Court orientation, run-out space, where the seating goes, where the goal and lights sit — these are design decisions, and they’re the difference between a court that gets used daily and one that gets used twice. We work them out on site as part of the plan, then build the whole thing as one project on one contract.',
         ],
       },
     ],
@@ -1314,7 +1314,7 @@ export const services: Service[] = [
       },
       {
         q: 'Can you build on a sloped lot?',
-        a: 'Yes — that’s most of East Tennessee. It usually means cut-and-fill, sometimes a retaining wall on the high side, and a drainage plan. We build the walls and drainage in-house, so it’s one crew and one contract.',
+        a: 'Yes — that’s most of East Tennessee. It usually means cut-and-fill, sometimes a retaining wall on the high side, and a drainage plan. We handle the walls and drainage as part of the same project, so it’s one plan and one point of contact instead of coordinating two trades.',
       },
       {
         q: 'Can the court do more than basketball?',
@@ -1342,7 +1342,7 @@ export const services: Service[] = [
     primaryKeyword: 'backyard renovation Knoxville TN',
     intro: [
       'A full backyard build is what happens when you stop adding one project at a time and design the whole space at once. Instead of a patio this year, a wall next year and a cover someday, we plan the finished backyard up front — how it drains, how you move through it, where you gather — then build it in one coordinated project.',
-      'This is our flagship work, and it’s where doing everything in-house pays off. Grading, drainage, concrete, pavers, walls, covered structures, an outdoor kitchen and lighting are all one crew and one plan — no coordinating three contractors who each blame the other when something doesn’t line up.',
+      'This is our flagship work, and it’s where one company, one plan and one point of contact pays off. Grading, drainage, concrete, pavers, walls, covered structures, an outdoor kitchen and lighting are planned together and managed by us — so you’re not coordinating three contractors who each blame the other when something doesn’t line up.',
     ],
     sections: [
       {
@@ -1390,8 +1390,8 @@ export const services: Service[] = [
         a: 'Yes — and on our sloped, clay lots it’s the part that makes or breaks everything above it. We plan grading and drainage first so the finished space stays level, dry and usable for decades.',
       },
       {
-        q: 'Is it really one crew for everything?',
-        a: 'Yes. Concrete, pavers, walls, structures, the kitchen and lighting are all handled in-house on one contract. That’s the whole advantage of a full build — no finger-pointing between separate contractors when pieces don’t line up.',
+        q: 'Do I deal with one company or a bunch of contractors?',
+        a: 'One company. We design the whole project and manage the trades on it, so it’s one plan, one contract and one point of contact — no finger-pointing between separate contractors when pieces don’t line up.',
       },
     ],
     related: ['outdoor-living', 'outdoor-living/patio-covers', 'outdoor-living/outdoor-kitchens', 'outdoor-living/sport-courts', 'retaining-walls', 'pavers/patios'],

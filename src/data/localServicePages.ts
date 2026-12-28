@@ -960,13 +960,13 @@ export const localServicePages: LocalServicePage[] = [
     primaryKeyword: 'outdoor living Maryville TN',
     intro: [
       'Maryville and the rest of Blount County are hilly — which is exactly why outdoor living here is as much about walls and grading as the patio on top. Before we build the space you’ll actually use, we carve a level, well-drained one out of the slope. We design and build complete outdoor living spaces across Maryville, Alcoa and Blount County.',
-      'A full project ties the pieces together: a paver or concrete patio, a cover over it, a kitchen or grill station, a fire feature, and the retaining walls and drainage that hold it all in place. We plan the whole space first, then build it as one project with one crew.',
+      'A full project ties the pieces together: a paver or concrete patio, a cover over it, a kitchen or grill station, a fire feature, and the retaining walls and drainage that hold it all in place. We plan the whole space first, then build it as one project — one plan, one point of contact.',
     ],
     sections: [
       {
         h2: 'Walls first, then the patio',
         body: [
-          'On a Maryville slope, the retaining wall under a patio isn’t an add-on — it’s what makes the patio possible. We build the wall, backfill and drainage to hold the grade, then build the living space on top so nothing settles or slides. Doing both in-house means one crew and one plan instead of coordinating two trades.',
+          'On a Maryville slope, the retaining wall under a patio isn’t an add-on — it’s what makes the patio possible. We build the wall, backfill and drainage to hold the grade, then build the living space on top so nothing settles or slides. Doing both as one project means one plan and one point of contact instead of coordinating two trades.',
         ],
       },
       {
@@ -984,7 +984,7 @@ export const localServicePages: LocalServicePage[] = [
     faqs: [
       {
         q: 'Can you build on a steep Maryville lot?',
-        a: 'Yes — most of our Blount County projects involve some cut-and-fill and a retaining wall to create level, usable space. We handle the walls, drainage and grading in-house as part of the build.',
+        a: 'Yes — most of our Blount County projects involve some cut-and-fill and a retaining wall to create level, usable space. We handle the walls, drainage and grading as part of the same project.',
       },
       {
         q: 'Do you need to come out first?',
@@ -1011,7 +1011,7 @@ export const localServicePages: LocalServicePage[] = [
     primaryKeyword: 'outdoor living Farragut TN',
     intro: [
       'Farragut homeowners tend to want the whole backyard to work together — a covered patio you can use in the rain, a real outdoor kitchen, a fire feature, and lighting that keeps it usable after dark. That’s our favorite kind of project, and we design and build it as one space, not a pile of separate add-ons.',
-      'In neighborhoods like Fox Den, Village Green and Concord, the finish details are the point: material matching, clean rooflines on covers, integrated kitchens, and hardscape that reads as designed. We plan the full space first, then build it with one crew.',
+      'In neighborhoods like Fox Den, Village Green and Concord, the finish details are the point: material matching, clean rooflines on covers, integrated kitchens, and hardscape that reads as designed. We plan the full space first, then build it as one project — one point of contact.',
     ],
     sections: [
       {
@@ -1068,7 +1068,7 @@ export const localServicePages: LocalServicePage[] = [
       {
         h2: 'Built for West Knox lots',
         body: [
-          'Newer West Knoxville and Hardin Valley lots are often graded flat up top with a drop-off behind — which means a retaining wall and real drainage before the patio ever goes in. We build the walls and grading in-house, so the finished space stays level and dry.',
+          'Newer West Knoxville and Hardin Valley lots are often graded flat up top with a drop-off behind — which means a retaining wall and real drainage before the patio ever goes in. We handle the walls and grading as part of the build, so the finished space stays level and dry.',
         ],
       },
       {

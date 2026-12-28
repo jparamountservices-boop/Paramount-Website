@@ -24,7 +24,7 @@ faqs:
   - q: "What's the best direction to face a home court?"
     a: "North-south, if the lot allows it. Facing the goal east or west means somebody is shooting into the sun every evening. It's a small detail that makes a real difference in how often the court gets used."
   - q: "Can you build a court on a sloped lot?"
-    a: "Yes — that's most of East Tennessee. It usually means cut-and-fill, sometimes a retaining wall on the high side, and a drainage plan. We build retaining walls in-house, so it's one crew and one contract instead of coordinating two."
+    a: "Yes — that's most of East Tennessee. It usually means cut-and-fill, sometimes a retaining wall on the high side, and a drainage plan. We handle the walls and drainage as part of the same project, so it's one plan and one point of contact instead of coordinating two trades."
   - q: "Can you put pickleball lines on it too?"
     a: "Yes, and we recommend it. A pickleball court is 20' x 44', which fits inside most half courts. Two line colors, one surface, twice the use."
 ---
@@ -171,7 +171,7 @@ That said, here's what **the concrete floor itself** runs on a typical flat, acc
 We don't do free estimates, and we'll tell you why up front: an honest court quote takes an hour on site looking at grade, drainage, access, and soil. That's real work, and doing it for free means either rushing it or padding everybody else's price to cover it. So our process is:
 
 1. **Phone consultation first.** We talk through your space, your timeline, and a realistic budget range. If it's not a fit, we'll tell you on that call and neither of us has wasted an afternoon.
-2. **$200 consultation deposit.** This books the on-site visit and is credited in full toward your project.
+2. **$300 consultation deposit.** This books the on-site visit and is credited in full toward your project.
 3. **On-site design consultation.** We walk the lot, shoot grades, look at drainage and access, talk through sizing, finishes, goal placement, and lighting, and you get a detailed written proposal.
 
 We've been building concrete and outdoor living projects across East Tennessee since 2018, and we're licensed in Tennessee. We don't cut corners, we pour them.
@@ -196,7 +196,7 @@ A well-built, well-placed court is a genuine selling feature in family-heavy nei
 North-south, if the lot allows it. Facing the goal east or west means somebody is shooting into the sun every evening. It's a small detail that makes a real difference in how often the court gets used.
 
 **Can you build a court on a sloped lot?**
-Yes — that's most of East Tennessee. It usually means cut-and-fill, sometimes a [retaining wall on the high side](/retaining-walls/), and a drainage plan. We build retaining walls in-house, so it's one crew and one contract instead of coordinating two.
+Yes — that's most of East Tennessee. It usually means cut-and-fill, sometimes a [retaining wall on the high side](/retaining-walls/), and a drainage plan. We handle the walls and drainage as part of the same project, so it's one plan and one point of contact instead of coordinating two trades.
 
 **Can you put pickleball lines on it too?**
 Yes, and we recommend it. A pickleball court is 20' x 44', which fits inside most half courts. Two line colors, one surface, twice the use.
