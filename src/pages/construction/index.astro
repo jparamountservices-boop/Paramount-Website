@@ -1,0 +1,103 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import TrustBar from '../../components/TrustBar.astro';
+import CtaBand from '../../components/CtaBand.astro';
+import QuoteForm from '../../components/QuoteForm.astro';
+import { company } from '../../data/company';
+import { constructionSections, constructionMinimum } from '../../data/construction';
+import { breadcrumbSchema, serviceSchema } from '../../lib/schema';
+
+const path = '/construction/';
+const crumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Construction', path },
+];
+const schemas = [
+  breadcrumbSchema(crumbs),
+  serviceSchema({
+    name: 'Construction',
+    description:
+      'Home additions, kitchen and bath remodels, basements, garages, sunrooms and whole-home remodels in Knoxville and East Tennessee.',
+    path,
+    serviceType: 'General Construction',
+  }),
+];
+---
+
+<BaseLayout
+  title="Construction in Knoxville, TN | Additions, Remodels & Garages | Paramount"
+  description="Home additions, kitchen & bath remodels, basements, garages and whole-home remodels in Knoxville & East TN. Projects start at $15,000. Call (865) 237-9770."
+  path={path}
+  schemas={schemas}
+>
+  <Breadcrumbs items={crumbs} />
+
+  <!-- Hero -->
+  <section class="wrap grid gap-10 pb-6 pt-4 lg:grid-cols-[1.15fr_1fr] lg:items-center">
+    <div>
+      <p class="eyebrow">Design & Build · Knoxville & East Tennessee</p>
+      <h1 class="mt-3 text-4xl font-black sm:text-5xl">Construction in Knoxville, TN</h1>
+      <p class="mt-5 max-w-xl text-lg text-[var(--color-concrete)]">
+        Additions, remodels and new builds — designed, permitted and built by one company. We draw
+        the plans, pull the permits, manage the trades and run the job to the final walkthrough.
+      </p>
+      <div class="mt-5 inline-block rounded-lg border-l-4 border-[var(--color-flame)] bg-[var(--color-graphite)] px-4 py-3 text-[var(--color-bone)]">
+        <strong>Construction projects start at {constructionMinimum}.</strong><br />
+        <span class="text-sm text-[var(--color-concrete-dim)]">Concrete and outdoor living projects start at $5,000.</span>
+      </div>
+      <div class="mt-7 flex flex-wrap gap-3">
+        <a href="/contact/" class="btn btn-primary">Get a Free Phone Consultation</a>
+        <a href={company.phoneHref} class="btn btn-ghost">Call {company.phone}</a>
+      </div>
+    </div>
+    <div class="rounded-xl border border-[var(--color-steel)] bg-[var(--color-graphite)] p-6">
+      <p class="mb-1 text-sm font-bold uppercase tracking-wider text-[var(--color-flame)]">Free Phone Consultation</p>
+      <p class="mb-4 text-sm text-[var(--color-concrete-dim)]">Tell us about your project — we’ll get right back to you.</p>
+      <QuoteForm compact />
+    </div>
+  </section>
+
+  <TrustBar />
+
+  <!-- One company -->
+  <section class="wrap prose-dark py-12">
+    <div class="mx-auto max-w-3xl">
+      <h2>One company, one plan, one point of contact</h2>
+      <p>
+        Most remodels and additions go sideways in the handoffs — between the designer, the different
+        trades, and whoever is supposed to be in charge. We keep it under one roof: we design the
+        project, handle the drawings, engineering and permits as a separate paid design step, and
+        then build it. You get one plan, one price and one number to call.
+      </p>
+      <p>
+        Larger construction work starts with that paid design step before any build contract, so the
+        scope, the drawings and the price are settled before the first wall comes down.
+      </p>
+    </div>
+  </section>
+
+  <!-- Sections -->
+  <section class="wrap pb-14">
+    <div class="mx-auto max-w-3xl space-y-10">
+      {constructionSections.map((s) => (
+        <div id={s.slug} class="scroll-mt-24">
+          <h2 class="text-2xl font-extrabold text-[var(--color-bone)]">{s.label}</h2>
+          <p class="mt-2 text-[var(--color-concrete)]">{s.body}</p>
+          {s.links && (
+            <p class="mt-2 text-sm">
+              {s.links.map((l, i) => (
+                <>
+                  {i > 0 && <span class="text-[var(--color-concrete-dim)]"> · </span>}
+                  <a href={l.href} class="font-semibold text-[var(--color-flame-300)] underline">{l.label}</a>
+                </>
+              ))}
+            </p>
+          )}
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <CtaBand heading="Planning an addition or remodel? Let’s talk it through." />
+</BaseLayout>
